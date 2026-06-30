@@ -2,172 +2,220 @@ import React, { useState, useEffect } from 'react';
 
 const biddingSteps = [
   {
-    title: "1. Insert DSC USB Token",
-    desc: "Plug in the physical USB token containing your Digital Signature Certificate (DSC) into your computer's USB port.",
-    tip: "Make sure the DSC driver software (e.g., ePass2003, WD ProxKey) is installed and active in your system tray.",
+    title: "1. Download Tender Documents",
+    desc: "Download every document under the tenders document section. Along with that, click on 'Download as zip file' and extract the zip file in another folder.",
+    tip: "Ensure all extracted PDFs and template files are placed in a dedicated workspace folder on your local drive.",
     image: "/assets/step1.png"
   },
   {
-    title: "2. Open Portal Homepage",
-    desc: "Navigate to the official {PORTAL_NAME} homepage ({PORTAL_HOST}).",
-    tip: "If you get SSL warning prompts, click 'Advanced' and proceed. This is standard for government sites.",
+    title: "2. Online Bidder Enrollment",
+    desc: "If you don't have a bidder enrollment, click on 'Online Bidder Enrollment' on the homepage.",
+    tip: "Make sure you have a valid email address and mobile number ready for OTP validation.",
     image: "/assets/step2.png"
   },
   {
-    title: "3. Open Login Dialog",
-    desc: "Click on the 'Click here to Login' button at the top right of the homepage to open the credentials dialog.",
-    tip: "Keep your login credentials handy.",
+    title: "3. Fill Enrollment Details",
+    desc: "Fill in all the required company information, contact details, and credentials.",
+    tip: "Double-check your business registration and PAN details before typing.",
     image: "/assets/step3.png"
   },
   {
-    title: "4. Input Bidder Credentials",
-    desc: "Enter your registered Bidder Login ID and Password in the respective input fields.",
-    tip: "Login IDs are case-sensitive. Check for trailing spaces.",
+    title: "4. Submit Enrollment",
+    desc: "Click the Submit button to save your enrollment details and register your account.",
+    tip: "Wait for the confirmation email containing your temporary password if prompted.",
     image: "/assets/step4.png"
   },
   {
-    title: "5. Security Captcha Check",
-    desc: "Type the alphanumeric Captcha code shown in the image box and click the Login button.",
-    tip: "If the Captcha is hard to read, click the refresh button next to it to load a new one.",
+    title: "5. Open Login Dialog",
+    desc: "Click the Login button on the homepage to open the credentials screen.",
+    tip: "Ensure your Class III DSC token is inserted before proceeding.",
     image: "/assets/step5.png"
   },
   {
-    title: "6. Bidder Dashboard View",
-    desc: "Verify that you have logged in successfully. Your browser URL should now show the dashboard link: {DASHBOARD_URL}",
-    tip: "If you clicked 'Go to Direct Tender Page (Apply)' on our website, you will be redirected directly to this tender inside your profile (Step 11). You can skip the search steps (Steps 7-10) entirely!",
+    title: "6. Enter Credentials & Captcha",
+    desc: "Write all your login information (User ID and Password) and the alphanumeric captcha code, then click Proceed.",
+    tip: "If the captcha is illegible, refresh it to get a new code.",
     image: "/assets/step6.png"
   },
   {
-    title: "7. Go to Tender Search (Fallback)",
-    desc: "Click on the 'Search Active Tenders' link in the dashboard navigation sidebar to begin searching.",
-    tip: "Fallback step: If the direct redirect didn't open the tender details in your profile, follow this step to search manually.",
+    title: "7. DSC Login Authentication",
+    desc: "You will see a digital certificate authentication screen. Click the 'DSC Login' button.",
+    tip: "The portal will prompt your browser to load the local cryptographic signing software.",
     image: "/assets/step7.png"
   },
   {
-    title: "8. Paste Tender ID (Fallback)",
-    desc: "Paste the copied Tender ID into the specific 'Tender ID' search field.",
-    tip: "The Tender ID is already copied to your clipboard! Press Ctrl+V to paste.",
+    title: "8. Download Java File",
+    desc: "A Java JNLP file will be downloaded. Click on that file in the downloads section of Chrome.",
+    tip: "You must have Java JRE installed on your computer for this file to open.",
     image: "/assets/step8.png"
   },
   {
-    title: "9. Run Search Query (Fallback)",
-    desc: "Click the Search button to query the portal database for the specific tender.",
-    tip: "Make sure other search filters like Organization or Classification are left empty to avoid empty results.",
+    title: "9. Load Java Signer Utility",
+    desc: "The Java signer utility will load in the background.",
+    tip: "Do not close the loading dialog; it may take a few seconds to run the security check.",
     image: "/assets/step9.png"
   },
   {
-    title: "10. View Tender Results (Fallback)",
-    desc: "Verify the search result matches the tender name, organization chain, and reference number.",
-    tip: "Click on the tender title to open the tender details page.",
+    title: "10. Accept Java Security Warning",
+    desc: "Click on the checkbox to accept the warning, then click OK/Run.",
+    tip: "Granting permissions allows the utility to access your physical USB DSC token.",
     image: "/assets/step10.png"
   },
   {
-    title: "11. Enroll in Tender",
-    desc: "Click the 'Enroll in Tender' button at the bottom of the details page to add it to your account workspace.",
-    tip: "Enrolling adds the tender to your favorites. This allows you to find it under the 'My Tenders' tab in your profile dashboard to start submission.",
+    title: "11. Enter DSC PIN",
+    desc: "Write your user pin/passcode for your DSC token and click OK.",
+    tip: "The PIN is provided by your USB token provider. Be careful as too many wrong attempts will lock it.",
     image: "/assets/step11.png"
   },
   {
-    title: "12. Go to My Tenders",
-    desc: "Go to the 'My Tenders' option in the dashboard itself. Here you will find the direct tender page where you can start applying.",
-    tip: "You should see the newly enrolled tender listed here. Click on the action icon to begin uploading documents.",
+    title: "12. Bypass Alert Dialog",
+    desc: "For the alert dialog, click on the checkbox of 'I agree' and click Skip.",
+    tip: "This bypasses non-critical security warnings about minor certificate chains.",
     image: "/assets/step12.png"
   },
   {
-    title: "13. Initialize Submission",
-    desc: "Click on the action icon next to the tender (usually a pencil or file icon) to start the bid submission wizard.",
-    tip: "Make sure you have all folders ready on your PC.",
+    title: "13. Land on Dashboard",
+    desc: "You will land on your bidder profile dashboard.",
+    tip: "Here you can access active tenders, check past submissions, and view messages.",
     image: "/assets/step13.png"
   },
   {
-    title: "14. Download Tender Docs",
-    desc: "Download the primary Tender Notice PDF and technical requirements document pack.",
-    tip: "Read the technical criteria carefully before compiling your PDFs.",
+    title: "14. Search Active Tenders",
+    desc: "Under the dashboard in bid management, click on 'Search Active Tenders'. Add the tender ID in the respective column and click Search.",
+    tip: "Copy the Tender ID from our web portal beforehand for easy pasting.",
     image: "/assets/step14.png"
   },
   {
-    title: "15. Download BOQ File",
-    desc: "Download the official BOQ (Bill of Quantities) Excel sheet templates from the documents list.",
-    tip: "Keep the BOQ in a secure folder and do not rename it.",
+    title: "15. Set Tender as Favorite",
+    desc: "Click on the checkbox under the favorite column and click on 'Set Open Tender as Favorite'.",
+    tip: "Favoriting saves the tender in your workspace so you do not have to search for it again.",
     image: "/assets/step15.png"
   },
   {
-    title: "16. Review Checklists",
-    desc: "Review the checklist of required folders, forms, and technical sheets for the bid.",
-    tip: "Missing a single checklist item can lead to automatic technical disqualification.",
+    title: "16. Open My Tenders",
+    desc: "Click on 'My Tenders' under the bid management sidebar, then click on the target tender in the list.",
+    tip: "This opens the tender workspace page where submission is initialized.",
     image: "/assets/step16.png"
   },
   {
-    title: "17. Process Tender Fee",
-    desc: "Pay the required Tender Processing Fee online, or prepare details of the offline instrument (e.g. DD details).",
-    tip: "Double check the fee amount. Under-paying or incorrect draft details will fail technical evaluation.",
+    title: "17. View Tender Details",
+    desc: "View the details of the tender you want to submit.",
+    tip: "Review closing dates and document formats one last time.",
     image: "/assets/step17.png"
   },
   {
-    title: "18. Pay EMD Deposit",
-    desc: "Submit EMD (Earnest Money Deposit) payment online, or upload exemption certificate scans (like MSME/NSIC).",
-    tip: "If claiming exemption, make sure your MSME registration certificate is active and covers this work category.",
+    title: "18. Proceed for Bid Submission",
+    desc: "Click on the 'Proceed for Bid Submission' button.",
+    tip: "This starts the multi-step upload and payment wizard.",
     image: "/assets/step18.png"
   },
   {
-    title: "19. Save Fee Receipts",
-    desc: "Save the PDF receipt of online transaction, or scan the offline DD/Banker's Cheque.",
-    tip: "Ensure the scan is clear, showing bank details, date, and draft number.",
+    title: "19. Accept Terms & Conditions",
+    desc: "In the terms and conditions screen, click on the checkbox to agree, and then click Next.",
+    tip: "Read the legal agreements/clauses carefully before agreeing.",
     image: "/assets/step19.png"
   },
   {
-    title: "20. Prepare Technical PDFs",
-    desc: "Compile PAN card, GST registration, company profiles, audit statements, and work orders into clean PDFs.",
-    tip: "The maximum size for each PDF upload is usually 10MB. Compress files if necessary.",
+    title: "20. Verify Bidder Details",
+    desc: "You will land under the bidder details section.",
+    tip: "Confirm your company name and address details are fully accurate.",
     image: "/assets/step20.png"
   },
   {
-    title: "21. Upload Technical Documents",
-    desc: "Browse and upload all technical qualification PDFs into their designated slots in the bid submission wizard.",
-    tip: "Ensure documents are uploaded in the correct slot (e.g. Fee folder, Technical folder).",
+    title: "21. Confirm & Click Next",
+    desc: "Review the bidder details page and click Next.",
+    tip: "Proceeding moves you to the fee and EMD payment section.",
     image: "/assets/step21.png"
   },
   {
-    title: "22. Open & Fill BOQ Excel",
-    desc: "Open the downloaded BOQ Excel file. Enable macros, enter your bidder name and pricing rates in the green cells.",
-    tip: "Click the 'Validate' button inside the sheet. Fix any errors highlighted before saving.",
+    title: "22. EMD Exemption Screen",
+    desc: "EMD exemption screen will appear. Click Yes/No accordingly and click next.",
+    tip: "Select Yes if you qualify for MSME/NSIC fee exemptions and have your certificate scan handy.",
     image: "/assets/step22.png"
   },
   {
-    title: "23. Upload BOQ Sheet",
-    desc: "Browse and upload the filled, validated BOQ Excel file into the Finance folder slot.",
-    tip: "Do NOT rename the file or alter its cells/formulas. It must be uploaded exactly with its original downloaded name.",
+    title: "23. Offline Payment Mode",
+    desc: "Scroll down and click on pay offline for payment.",
+    tip: "Offline instruments include Demand Drafts (DD) or Banker's Cheques as specified in the tender notice.",
     image: "/assets/step23.png"
   },
   {
-    title: "24. Confirm Uploaded List",
-    desc: "Review the checklist summary screen showing technical, fee, and financial uploads are completed and green.",
-    tip: "Ensure file sizes and names are correct before proceeding to the signing phase.",
+    title: "24. Confirm Offline Instrument Details",
+    desc: "Confirm payment details for Tender Fee and EMD offline instruments, and save the payment details.",
+    tip: "Double check that the bank instrument details match your actual draft sheets.",
     image: "/assets/step24.png"
   },
   {
-    title: "25. Launch DSC Utility",
-    desc: "Click on the 'Encrypt & Sign' button. The portal will launch the Java/Browser PKI dsc-signer software.",
-    tip: "Ensure Java is updated and running on your system. Grant security permissions when prompted.",
+    title: "25. Save & Proceed to Uploads",
+    desc: "Click 'Save & Proceed' to go to the next stage of document uploads.",
+    tip: "Saving locks your payment details before document slots are generated.",
     image: "/assets/step25.png"
   },
   {
-    title: "26. Select DSC Certificate",
-    desc: "Select your Digital Signature Certificate (Class-3 signing) from the list inside the pop-up utility.",
-    tip: "Enter your DSC USB token PIN to authorize access to the private key.",
+    title: "26. Upload Fee & EMD Documents",
+    desc: "Browse and upload scanned copies of Tender Fee receipt and EMD instrument in the Fee folder slot.",
+    tip: "Ensure scans are in PDF format and fully legible.",
     image: "/assets/step26.png"
   },
   {
-    title: "27. Digitally Sign Files",
-    desc: "Let the utility sign each of the uploaded technical PDFs and the financial BOQ sheet cryptographically.",
-    tip: "Wait patiently while the sign utility runs. Do not refresh or close the browser tab.",
+    title: "27. Upload Technical Document Scan Pack",
+    desc: "Upload technical qualification PDFs such as PAN, GST, work orders, and audit statements in the Technical Folder slots.",
+    tip: "Compress large PDF documents to stay under the 10MB limit if needed.",
     image: "/assets/step27.png"
   },
   {
-    title: "28. Final Submit & Receipt",
-    desc: "Click the final Submit button. Save or download the Bid Submission Confirmation Receipt (GePNIC receipt).",
-    tip: "This receipt shows the exact date-time stamp of submission. Keep it safe as your official proof.",
+    title: "28. Save Technical Document List",
+    desc: "Review the completed file upload status indicator table and click 'Save & Proceed'.",
+    tip: "Check that all technical document slots show green checkmarks indicating successful uploads.",
     image: "/assets/step28.png"
+  },
+  {
+    title: "29. Download BOQ Excel Sheet",
+    desc: "Download the official BOQ (Bill of Quantities) financial spreadsheet template from the documents section.",
+    tip: "Keep the file name unchanged on your system to prevent system check errors.",
+    image: "/assets/step29.png"
+  },
+  {
+    title: "30. Fill & Validate BOQ spreadsheet",
+    desc: "Open the BOQ spreadsheet, enable macros, enter your name/rates in green cells, and click the Validate button.",
+    tip: "Ensure the validation pop-up says 'BOQ is error-free' before saving.",
+    image: "/assets/step30.png"
+  },
+  {
+    title: "31. Upload BOQ spreadsheet",
+    desc: "Browse and upload the filled, validated BOQ financial sheet into the Financial folder slot.",
+    tip: "Do not change formatting or columns; it must be uploaded exactly as saved.",
+    image: "/assets/step31.png"
+  },
+  {
+    title: "32. Confirm Upload Summary",
+    desc: "Review the complete summary list of all uploaded technical and financial files, and click 'Proceed for Bid Signing'.",
+    tip: "Ensure files are mapped to the correct columns before signing.",
+    image: "/assets/step32.png"
+  },
+  {
+    title: "33. Launch PKI Signer Applet",
+    desc: "Click the 'Encrypt & Sign' button. The browser will run the Java JNLP dsc-signer applet.",
+    tip: "Grant security permissions to run the Java applet when prompted.",
+    image: "/assets/step33.png"
+  },
+  {
+    title: "34. Select DSC Signature Certificate",
+    desc: "Select your Class-3 signing Digital Signature Certificate from the utility certificate pop-up picker.",
+    tip: "Verify the certificate matches your registered bidder username.",
+    image: "/assets/step34.png"
+  },
+  {
+    title: "35. Authorize DSC signing",
+    desc: "Enter your USB DSC Token PIN inside the security prompt and click login to sign all files.",
+    tip: "Keep the USB token plugged in until the file signing check is complete.",
+    image: "/assets/step35.png"
+  },
+  {
+    title: "36. Final Submission Confirmation & Receipt",
+    desc: "Click the final Submit button. Save or download the generated Bid Submission Confirmation receipt containing timestamp stamps.",
+    tip: "This receipt contains the unique Bid ID. It is your only official proof of successful application.",
+    image: "/assets/step36.png"
   }
 ];
 
@@ -886,7 +934,7 @@ function App() {
                       }}
                       className="bg-zinc-900 hover:bg-zinc-800 text-zinc-300 border border-white/5 font-semibold py-1.5 px-3.5 rounded-lg text-xs transition-all active:scale-[0.98] cursor-pointer flex items-center gap-1.5 justify-center"
                     >
-                      <span>📖</span> Register Guide
+                      <span>📖</span> Bidder Guide
                     </button>
                     <button 
                       onClick={() => {
@@ -940,7 +988,7 @@ function App() {
             <div className="fixed top-0 right-0 w-[420px] h-screen bg-zinc-950/85 backdrop-blur-xl border-l border-white/10 shadow-[0_0_50px_rgba(0,0,0,0.8)] z-50 flex flex-col transition-all">
               {/* Drawer Header */}
               <div className="p-6 border-b border-white/5 flex justify-between items-center bg-black/20">
-                <h3 className="text-base font-bold text-white">Bidding Companion</h3>
+                <h3 className="text-base font-bold text-white">Bidder Guide</h3>
                 <button 
                   onClick={() => setShowCompanion(false)}
                   className="text-zinc-500 hover:text-zinc-300 text-lg cursor-pointer transition-all"
