@@ -1,0 +1,969 @@
+<head>
+	<base target="_self">
+	<title>eProcurement System Government of India</title>
+</head>
+<!-- BEGIN: HEADER -->
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+<title>eProcurement System</title>
+<script type="text/javascript">djConfig = {"baseRelativePath":"/eprocure/app?service=asset&path=%2Fgep%2F","preventBackButtonFix":false,"parseWidgets":false,"locale":"en-us"} </script>
+
+<script type="text/javascript" src="/eprocure/app?service=asset&path=%2Fgep%2Fgep.js"></script><script type="text/javascript" src="/eprocure/app?service=asset&path=%2Fgep%2Fgep2.js"></script>
+<script type="text/javascript">
+dojo.registerModulePath("tapestry", "/eprocure/app?service=asset&path=%2Ftapestry%2F");
+</script>
+<script type="text/javascript" src="/eprocure/app?service=asset&path=%2Ftapestry%2Fcore.js"></script>
+<script type="text/javascript">
+dojo.require("tapestry.namespace");
+tapestry.requestEncoding='UTF-8';
+</script>
+<link rel="stylesheet" type="text/css" href="/eprocure/css/nicgep_web_style.css" />
+</head>
+<head>
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="no-cache">
+<meta http-equiv="Expires" content="-1">
+<meta http-equiv="Cache-Control" content="no-cache">
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<noscript>
+	<meta http-equiv="Refresh" content="2;url=https://eprocure.gov.in/eprocure/app?page=ErrorNotice&amp;service=page" id="Any"></meta> 
+</noscript>
+<link href="includes/dialog/dialog_box.css" rel="stylesheet" type="text/css">
+<link rel="shortcut icon" href="images/nation.ico" ></link>
+<link href="includes/dialog/nicgep_color_theme.css" rel="stylesheet" type="text/css">
+
+
+
+<!-- Javascript -->
+<script language="JavaScript" type="text/JavaScript" src="includes/evaluator.js"></script>
+<script language="javascript" src="includes/MessageDigest.js" ></script>
+<script language="JavaScript" type="text/JavaScript" src="includes/dialog/dialog_box.js"></script>
+<!-- End -->
+<script language="JavaScript" type="text/JavaScript">
+<!--
+	function MM_swapImgRestore() { //v3.0
+	  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+	}
+	
+	function MM_preloadImages() { //v3.0
+	  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+	    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+	    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+	}
+	
+	function MM_findObj(n, d) { //v4.01
+	  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+	    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+	  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+	  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+	  if(!x && d.getElementById) x=d.getElementById(n); return x;
+	}
+	
+	function MM_swapImage() { //v3.0
+	  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+	   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+	}
+//-->
+</script>
+
+</head>
+
+
+<body onLoad="MM_preloadImages('images/homeb.png','images/contactb.png','images/sitemapb.png')" onunload="" onpageshow="if (event.persisted) noBack();" ondragstart="return false;" id="Body">
+
+	
+	<script type="text/javascript">
+
+	if(navigator.appName == 'Microsoft Internet Explorer')
+	{
+	document.onkeydown = fnCheckKeysMIE;
+	}
+	else if(navigator.appName == 'Netscape')
+	{
+	document.onkeydown = fnCheckKeysNMF;
+	}
+	
+	function fnCheckKeysNMF(event)
+	{
+	
+	var e=event? event : window.event;
+	var event_element=e.target? e.target : e.srcElement;
+	
+	if (event.ctrlKey && (event.keyCode==78 || event.keyCode==84 || event.which==78 || event.which==84))
+	{
+	return false;
+	}
+	
+	if (event.altKey && (event.keyCode==37 || event.which==37))
+	{
+	return false;
+	}
+	
+	if (event.keyCode==8 && (event_element.tagName != 'INPUT' && event_element.tagName != 'TEXTAREA'))
+	{
+	return false;
+	}
+	
+	}
+	
+	function fnCheckKeysMIE()
+	{
+	
+	var e=event? event : window.event;
+	var event_element=e.target? e.target : e.srcElement;
+	
+	if (event.ctrlKey && (event.keyCode==78 || event.keyCode==84 || event.which==78 || event.which==84))
+	{
+	return false;
+	}
+	
+	if (event.altKey && (event.keyCode==37 || event.which==37))
+	{
+	return false;
+	}
+	
+	if (event.keyCode==8 && (event_element.tagName != 'INPUT' && event_element.tagName != 'TEXTAREA'))
+	{
+	return false;
+	}
+	
+	}
+
+	window.history.forward();
+	function noBack(){ window.history.forward(); }
+	
+	</script>
+		
+	<div id="content">
+		<table width="1004" height="100%" border="0" align="center" cellpadding="0" cellspacing="0" bgcolor="#FFFFFF">
+			<tr>
+				<td valign="top" height="40">
+					<table width="1000" border="0" align="center" cellspacing="0" cellpadding="0">
+    <tr> 
+    <td>
+		<table width="100%" height="22" border="0" cellpadding="0" cellspacing="0" id="Menu">
+		 <td width="210" height="22" align="right" class="date topBannerGradient"><a id="link1" name="link1" class="Menu" href="/eprocure/app?page=WebScreenReaderAccess&amp;service=page">Screen Reader Access</a>
+				
+		  </td>
+		</table>
+		</td>
+		</tr>
+   <tr> 
+    <td width="1005"><img border="0" width="1005" alt="Logo" src="images/topban.png" usemap="#Map" height="83" id="Any_0"></img></td>
+  </tr>		
+  <tr>
+    <td height="1" class="topBannerLine"></td>
+  </tr>
+
+  <tr> 
+    <td>
+		<table width="100%" height="22" border="0" cellpadding="0" cellspacing="0" id="Menu">
+        <tr> 
+          <td width="210" height="22" align="center" class="date primaryBg">
+				29-Jun-2026 
+		  </td>
+          <td align="center" class="secondaryBg">
+	           <span id="If">
+					<span id="For">
+						
+		             	 <span>
+							<a id="link1" name="link1" title="Search" class="Menu" href="/eprocure/app?page=FrontEndAdvancedSearch&amp;service=page" target="_self">Search</a>
+						</span>
+						<span class="divider1" id="Insert_2">|</span>
+					</span><span id="For_0">
+						
+		             	 <span>
+							<a id="link1" name="link1" title="Active Tenders" class="Menu" href="/eprocure/app?page=FrontEndLatestActiveTenders&amp;service=page" target="_self">Active Tenders</a>
+						</span>
+						<span class="divider1" id="Insert_2_0">|</span>
+					</span><span id="For_1">
+						
+		             	 <span>
+							<a id="link1" name="link1" title="Tenders by Closing Date" class="Menu" href="/eprocure/app?page=FrontEndListTendersbyDate&amp;service=page" target="_self">Tenders by Closing Date</a>
+						</span>
+						<span class="divider1" id="Insert_2_1">|</span>
+					</span><span id="For_2">
+						
+		             	 <span>
+							<a id="link1" name="link1" title="Corrigendum" class="Menu" href="/eprocure/app?page=FrontEndLatestActiveCorrigendums&amp;service=page" target="_self">Corrigendum</a>
+						</span>
+						<span class="divider1" id="Insert_2_2">|</span>
+					</span><span id="For_3">
+						
+		             	 <span>
+							<a id="link1" name="link1" title="Results of Tenders" class="Menu" href="/eprocure/app?page=ResultOfTenders&amp;service=page" target="_self">Bid Awards</a>
+						</span>
+						<span class="divider1" id="Insert_2_3">|</span>
+					</span><span id="For_4">
+						<span id="If_0_4">
+				            <a id="link1" name="link1" title="CPPP Home" class="Menu" href="http://eprocure.gov.in/cppp/" target="_self">CPPP Home</a>
+		             	 </span>
+		             	 
+						
+					</span>
+	          </span>
+	          
+          </td>
+          <td width="215" valign="middle" class="primaryBg">
+			<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+              <tr> 
+                <td width="28%"><div align="center"><a id="homeLink" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image4','','images/homeb.png',1)" page="Home" href="/eprocure/app?service=restart"><img src="images/homea.png" alt="Home" name="Image4" width="47" height="18" border="0"></a></div></td>
+                <td width="40%"><div align="center"><a id="PageLink_6" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image5','','images/contactb.png',1)" href="/eprocure/app?page=FrontEndContactUs&amp;service=page"><img src="images/contacta.png" alt="Contact Us" name="Image5" width="78" height="18" border="0"></a></div></td>
+                <td width="32%"><div align="center"><a id="PageLink_7" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image6','','images/sitemapb.png',1)" href="/eprocure/app?page=SiteMap&amp;service=page"><img src="images/sitemapa.png" alt="Sitemap" name="Image6" width="63" height="18" border="0"></a></div></td>                 
+              </tr>
+            </table></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+	<td>
+		<table width="100%" cellspacing="0" cellpadding="0">
+	<tr>
+		<td class="notice" width="20" align="right"><img src="images/notice.png" width="15" height="16" alt="Notices" /> </td>
+		<td class="notice_strip">
+			<marquee align="left" id="gepNotice" onMouseover="this.stop();" onMouseout="this.start();" scrolldelay="200">
+				
+				<span>
+					eProcurement System Government of India
+				</span>
+			</marquee>
+		</td>
+	</tr>
+</table>
+	</td>
+  </tr>
+</table>
+<map name="Map">
+  <a id="PageLink_8" shape="circle" coords="43,43,37" href="/eprocure/app?page=Home&amp;service=page"></a>
+</map>
+
+				</td>
+			</tr>
+			<tr>
+				<td valign="top">
+					<table width="100%" height="100%" cellspacing="0" cellpadding="0" border="0">
+						<tr>
+
+							<td width="214" class="navigation"><script language="javascript">
+
+	// Script to view document in popup
+	function popup(mylink, windowname)
+	{
+		if (! window.focus)return true;
+		var href;
+		if (typeof(mylink) == 'string')
+	 		href=mylink;
+		else
+			href=mylink.href;
+			window.open(href, "Popup", 'location=no, scrollbars=yes, toolbar=no, width=700, height=550, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes');
+			return false;   
+	}
+
+</script>
+
+<table width="100%" height="100%" cellspacing="0" cellpadding="0" class="left_nav">	
+	
+	<tr> 
+         <td height="10"></td>
+     </tr>
+     	
+	<tr>
+		<td valign="top">
+			<table width="214" border="0" cellspacing="0" cellpadding="0">
+				<span id="If_2">
+					<tr id="For_6">
+						<span id="If_0_5">
+							<span id="If_3">
+			             		<tr> 
+					             	<td height="37" background="images/textbg.png" align="center"><a id="GenericLink" rel="noopener noreferrer" title="MIS Reports" class="link1" href="https://gepnicreports.gov.in/eprocreports/eproc/" target="_blank">MIS Reports</a></td>
+					             </tr>
+			             	 </span>
+			             	 
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						</span>
+					</tr><tr id="For_7">
+						<span id="If_0_6">
+							
+			             	 <span>
+				             	 <tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink" title="Tenders by Location" class="link1" href="/eprocure/app?page=FrontEndTendersByLocation&amp;service=page" target="_self">Tenders by Location</a></td>
+				             	 </tr>
+			             	 </span>
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						</span>
+					</tr><tr id="For_8">
+						<span id="If_0_7">
+							
+			             	 <span>
+				             	 <tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_0" title="Tenders by Organisation" class="link1" href="/eprocure/app?page=FrontEndTendersByOrganisation&amp;service=page" target="_self">Tenders by Organisation</a></td>
+				             	 </tr>
+			             	 </span>
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						</span>
+					</tr><tr id="For_9">
+						<span id="If_0_8">
+							
+			             	 <span>
+				             	 <tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_1" title="Tenders by Classification" class="link1" href="/eprocure/app?page=FrontEndTendersByClassification&amp;service=page" target="_self">Tenders by Classification</a></td>
+				             	 </tr>
+			             	 </span>
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						</span>
+					</tr><tr id="For_10">
+						<span id="If_0_9">
+							
+			             	 <span>
+				             	 <tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_2" title="Tenders in Archive" class="link1" href="/eprocure/app?page=FrontEndTendersInArchive&amp;service=page" target="_self">Tenders in Archive</a></td>
+				             	 </tr>
+			             	 </span>
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						</span>
+					</tr><tr id="For_11">
+						<span id="If_0_10">
+							
+			             	 <span>
+				             	 <tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_3" title="Tenders Status" class="link1" href="/eprocure/app?page=WebTenderStatusLists&amp;service=page" target="_self">Tenders Status</a></td>
+				             	 </tr>
+			             	 </span>
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						</span>
+					</tr><tr id="For_12">
+						<span id="If_0_11">
+							
+			             	 <span>
+				             	 <tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_4" title="Cancelled Tenders" class="link1" href="/eprocure/app?page=WebCancelledTenderLists&amp;service=page" target="_self">Cancelled/Retendered</a></td>
+				             	 </tr>
+			             	 </span>
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						</span>
+					</tr><tr id="For_13">
+						<span id="If_0_12">
+							
+			             	 <span>
+				             	 <tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_5" title="Downloads" class="link1" href="/eprocure/app?page=StandardBiddingDocuments&amp;service=page" target="_self">Downloads</a></td>
+				             	 </tr>
+			             	 </span>
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						</span>
+					</tr><tr id="For_14">
+						<span id="If_0_13">
+							
+			             	 <span>
+				             	 <tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_9" title="D" class="link1" href="/eprocure/app?page=FrontEndDebarmentList&amp;service=page" target="_self">Debarment List</a></td>
+				             	 </tr>
+			             	 </span>
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						</span>
+					</tr><tr id="For_15">
+						<span id="If_0_14">
+							
+			             	 <span>
+				             	 <tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_10" title="Announcements" class="link1" href="/eprocure/app?page=WebAnnouncements&amp;service=page" target="_self">Announcements</a></td>
+				             	 </tr>
+			             	 </span>
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						</span>
+					</tr><tr id="For_16">
+						<span id="If_0_15">
+							
+			             	 <span>
+				             	 <tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_11" title="Recognitions" class="link1" href="/eprocure/app?page=WebAwards&amp;service=page" target="_self">Recognitions</a></td>
+				             	 </tr>
+			             	 </span>
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						</span>
+					</tr><tr id="For_17">
+						<span id="If_0_16">
+							
+			             	 <span>
+				             	 <tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_12" title="Site compatibility" class="link1" href="/eprocure/app?page=SiteComp&amp;service=page" target="_self">Site compatibility</a></td>
+				             	 </tr>
+			             	 </span>
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						</span>
+					</tr><tr id="For_18">
+						
+					</tr><tr id="For_19">
+						
+					</tr><tr id="For_20">
+						
+					</tr><tr id="For_21">
+						
+					</tr><tr id="For_22">
+						
+					</tr>
+					
+					<tr> 
+		                <td height="10"></td>
+		             </tr>
+				</span>
+				
+				<span id="If_15">
+					<tr> 
+	               		<td height="30" align="center">
+							<table width="160" height="114" border="0" align="center" cellpadding="0" cellspacing="0">
+								<tr id="For_24"> 
+				             		<tr>
+				             			<td height="15" valign="top"><a id="GenericLink_0" rel="noopener noreferrer" title="DashBoard" href="https://eprocure.gov.in/eprocdashboard?siteCode=EPROCURE" target="_blank"><img border="0" width="160" src="images/dashboard.png" height="34" id="Any_1"></img></a></td>
+				             		</tr>
+				             		 <tr> 
+						                <td height="10"></td>
+						             </tr>
+				             	 </tr><tr id="For_25"> 
+				             		<tr>
+				             			<td height="15" valign="top"><a id="GenericLink_0_0" rel="noopener noreferrer" title="link" href="https://gepnic.gov.in" target="_blank"><img border="0" width="160" src="images/Gepnic Logo.png" height="34" id="Any_2"></img></a></td>
+				             		</tr>
+				             		 <tr> 
+						                <td height="10"></td>
+						             </tr>
+				             	 </tr><tr id="For_26"> 
+				             		<tr>
+				             			<td height="15" valign="top"><a id="GenericLink_0_1" rel="noopener noreferrer" title="National Portal of India - External Link that open in a new window" href="http://india.gov.in" target="_blank"><img border="0" width="160" src="images/indiagovin.png" height="34" id="Any_3"></img></a></td>
+				             		</tr>
+				             		 <tr> 
+						                <td height="10"></td>
+						             </tr>
+				             	 </tr><tr id="For_27"> 
+				             		<tr>
+				             			<td height="15" valign="top"><a id="GenericLink_0_2" rel="noopener noreferrer" title="CPPP on eProcurement - External link that opens in a new window" href="http://eprocure.gov.in/cppp" target="_blank"><img border="0" width="160" src="images/cppp-img.png" height="34" id="Any_4"></img></a></td>
+				             		</tr>
+				             		 <tr> 
+						                <td height="10"></td>
+						             </tr>
+				             	 </tr><tr id="For_28"> 
+				             		<tr>
+				             			<td height="15" valign="top"><a id="GenericLink_0_3" rel="noopener noreferrer" title="Government e-Marketing of India - External link that opens in a new window" href="https://gem.gov.in" target="_blank"><img border="0" width="160" src="images/gem.png" height="34" id="Any_5"></img></a></td>
+				             		</tr>
+				             		 <tr> 
+						                <td height="10"></td>
+						             </tr>
+				             	 </tr>
+							</table>
+				 		</td>
+	             	</tr>					
+				</span>	
+				
+				<tr> 
+					<td height="30" align="center">&nbsp;</td>
+			  	</tr>							
+			  	
+			</table>
+		</td>
+	</tr>
+	
+</table></td>
+							<td class="page_content" valign="top">
+							<!-- Page content starts here -->
+								
+	<form method="post" action="/eprocure/app" id="BiddersManualKit">
+<div style="display:none;" id="BiddersManualKithidden"><input type="hidden" name="formids" value="If_17,iterRows_0,If_0_23,If_19,If_0_25,If_21,If_0_27,If_23,If_0_29,If_25,If_0_31,If_27,If_0_33,If_29,If_0_35,If_31,If_0_37,If_33,If_0_39,If_35,If_0_41,If_37,If_0_43,If_39,If_0_45,If_41,If_0_47,If_43,If_0_49,If_45,If_0_51,If_47" />
+<input type="hidden" name="seedids" value="ZH4sIAAAAAAAAAF1QQW7CMBAMh/5kjz7gQEN7bBBUqFBVUIlj5CYbsDC7UWwq0Tf1a/1DNxgQ4mLPeLzjGf/+JQ8/SdKb9MbKY/ttS4S+asym20reN0xI4YQpGEvYCvbovWXqUCPLGr9ybquTNCNxCaBHarVF5+TkhY6QqZyrY7z6yU1uKBo5Szst6qwGnakptzAQi7roQ5qqifMI+vlsWWgYXmAKj2rLe5zLuLh8SNoOFtktGcXn3jnETlfhKQpzrMMC6SDsFSWOLe/sQA9uFQk1VEsk6Xkuk9tKiF8YOhj3ZuWX/gGvZCi5TgEAAA==" />
+<input type="hidden" name="component" value="BiddersManualKit" />
+<input type="hidden" name="page" value="BiddersManualKit" />
+<input type="hidden" name="service" value="direct" />
+<input type="hidden" name="session" value="T" />
+<input type="hidden" name="submitmode" value="" />
+<input type="hidden" name="submitname" value="" />
+<input type="hidden" name="If_17" value="T" />
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAFVSz2sTQRSe3TTYGJU2rfgDhIAgKrgVBLF6sWkQ2qZRmlZRhDjdnabTTmamM7PpxoOkl3rooR70JujBY2/+AUJBEKnHnv2BVz0q6MU3m12b7GHYN9/33ve992bnB8pqhS41RMvj1PcaRHpNrA1RHuGGmrY3G0dlsc6ZwIGuUG3uOR/nvu69Yi4aqaBBHxvSEKptUKGyglt4jGHeGKsZRXnjRgXlfEWAEZSAMNRDqIgYzidwGY7/hNBQNmZvgHAoEH6NPib95csiXGQWzgPcpE0y35ZkDT1BDjhaooxUcTONR9J4ggcLit3FLEwhlwb2z4Ukqid8Q1ugM9KjUxKCEcxBaDQllKmWDLd7y5ygenKZ+KslESXobWmo4BbOVlCB6ltg4Q42yzXCiA/tJsigVFQoGHPiIqOrot/AFIfpEgUGjmra4DDTSaLMVGo7CztiqY1cKIPuqBM0n1zYUdqrDCiEisX0SBo0XKJBQFRxFvMQs+IMNfAWjllxz4p78Y62vj/b2z772UXONMq2bNeRQkMHpGrYXCRqc+fFmfzzL1suQpFE3c+FaoWYqNeYNw9b0gY35bmT+x+c2jsCFadQlmMudJTK2s171u7yyoYzc9+cyth664MIObOTcyUZXX9/saP79LtPofN2d/rC6t8BKFpObdo+D998FO5uPzz/y6CMDJYMOs2FoT6pG1FfjLvX9db45asegJZf0PbMJR2Mg9TwgVTyGj4VVWf/5Z+foPUg1ZKOjDNHkT2P91Vx+qskKy18e/3m98bTa90x9DiOMw7yBxaqsKlq7LpoRLG7M92n4MbRkXhOfj433omuZDeR/AeqnhVR3gMAAA==" />
+<input type="hidden" name="If_0_23" value="T" />
+<input type="hidden" name="If_19" value="T" />
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAF1SPWgUQRid3cvhXU4luYvEH4QFQVBxk0oUEZLLISS5nCGXGLQ5JruTvUnmdiYzs5c9C0kaLVKYQjvBFGmEdFZWgoWIxDK1P1gJ2graOLM/3p1bDDvz3rz3vu+bgx8gKzi46tG27WPH9hCzW1BIxG3kSyw79ly0q9BNn1DoiioWctn4sPDl8AUxQakKcg6UyKO8I0GxugbbcIxA3xurS45972YV5B2OFMMtK8JQD6FKI7iQwBW1/CMEEpMxfaIIx1zq1PED1C9focEK0XBBwS3cQosdhjbAQ2CoRKuYoBpspftSup/03SVO7kISpJCJXf1nqktYTDoSt5VPqcenTClB0FdGIymhggUjsNMrM4rFVBM562UaJugdJjH1NZytgiIWt1WEeSibdUSQo8pNkBzjmHLV5iRFRtRof4BpX3UXcRXghMCer3o6hbicTmNn1YxIGiMfMDdudYIWkgPdSn2UUQ4BJxE9ZBIMl7HrIm7NQT+AxJrFUr2Fk9rc1uZ2NKOdb7uHTy58MoExA7JtXXXIwVCXVAtaK4g/Onh2vvD0844JQMhA/JlKrRgRxQaxF9WUhIQtdvH00Xuj/gYpxWmQ9aFPRZja6snbOm5zbduYvSfPZLTeZg4AY27q8vheeG73+7zo84+fwtartzOX1v8MKNFKGlPXOTjxcmN58BbblyDD3FUJrsQ1NxaQp54yh3pOjbgBjaW4XY32jfFrtmJrgaLQaz4p6azyHu56J8/jo8W3jp7//qnM76fmzGDRzRGg11N9Kma/SjLj4te9/V/bj6/HfekpIbrRvT+wVJNgtDe/RVetuCzxn4/eHY/a5xTy76zQel2aYH8BMY8DhvUDAAA=" />
+<input type="hidden" name="If_0_25" value="T" />
+<input type="hidden" name="If_21" value="T" />
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAFVSz2sTQRid3RhsDUqbVNRDISCKgm7aHqQggk2DkDatYqqiCMt0d5pOO5mZzsymSQ+SXvRQsB70VlDEY2/+AYJeROqxZ3/gUb2JoBe/SXZtsodhZ96b9733fbP7A6W1QhdrouFxGng1Ir061oYoj3BDTcub6+xKYp0zgUNdodrccT7c/LL3nLkoV0EDATakJlTLoGxlBTdwgWFeK1SNorx2uYIGA0WAERaBMNRDqIgOnInhEiz/CZGhrGBPgHA4FEGVbpB++ZKIFpmFMwDXaZ0stCRZQw+QA46WKCPzuJ7sc8l+ioe3FLuNWZRALg3tnwuXqJ4KDG1AnVxPnaIQjGAOhUYSQolqyXCrV+YE1dPLJFgtimaMXpeGCm7hdAVlqb4GFm5gs1wljAQQN0YGpKJCQZtjFyk9L/oNlDl0lygwcFTTGoeeThNlyontNMyIJTYGIxl2Wx2jmfjAttIepaBCpFiH3pQGDRdpGBKVn8M8wiw/Sw28hWO2uGeLe50ZbX17srd9+pOLnBmUbtjUTYWGDkjzUX2RqIe7z0YzTz9vuQg1Jep+LqhlO0S9xrwFmJI2uC7Pntx/71TfEFAsozTHXOhmUtZO3rN2l1c2ndm75lTK6q0PIORsjD7ebjcL34eR7qvffQrt129nzq/+PQSipcSmzXnkavvl9v1zv94ZlJLhkkFXylwbFQV2Pto3wu/2QPtLQvkLhMO/Px3V/akuxR+f9Mcu+RNjE+Me3LeSWW3XwTjkDrgZPnATP5iPedXe3/nzE+zcS+xIR3ZujiC7Hu9TcftV4qlnv7549Xvz0WS3Uz2h4Eaq5/7h3AWDzsRBkmlCnnw3Tx7y5OM8Usp/MTCIPPQDAAA=" />
+<input type="hidden" name="If_0_27" value="T" />
+<input type="hidden" name="If_23" value="T" />
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAFVTPWgUQRSe3cthklNJLhETonIgCCpuUoliYy6HkOTu/Lmcok2Y7E4uk8zuTGZmL3uCkhRqkUJB7QRTWEkKwcZOsBKJZSoLf7BUW0Eb3+ztmrsrhnvzfe9933tvdvsnyiqJzjR40wmo6zSIcHysNJEOCTTVLacSRyW+FjCOPVWmSt+wPlz7uvOc2WiojHpdrEmDy5ZG+fIybuJxhoPGeE1LGjQulFGfKwkwvCIQBjoIZR7DuQQuwfGfEGrKxs0NEPZ53K3R26S7fImHC8zAOYB96pO5liCr6C6ywNEiZaSK/TQeSuPJwKtLdh2zMIVs6pl/NiRRNelq2gSdoQ6dIueM4ACEhlNCiSrBcKuzzGGqppaIu1LkUYJeFprywMDZMspTdQksXMF6qUYYcaHdBOkVknIJY05cZFSVdxuYDmC6RIKBA4o2ApjpFJF6OrWdhR2x1EZfKLz2qBM0l1yYUZqrDCiEksX0SGg0WKSeR2ShgoMQs8Is1fAWDhpxx4g78Y42vz/aeXj8s42sGZRtmq4jiQb2SNXQXyDy/vbTo7knXzZthCKB2j8bquVjolplzhxsSWnsixMju++t2lsCFadRNsABV1EqazbvGLtLyxvW7E09mjH11noRsipTpya2oiM3d0ZUl377Kay/fjdzcuVvDxQtpTZNn/0XH7+8d+zN1R8aZYS3qNFYpVXibujD856vt8cz3zw/cdYB1CTklTn7khbGQGtwTyt5Dh8Lcn332Z9fIHYrFROWiDOHkTkPdVXJdFdJdpr/tvXi98aDc+05dFiGjJ6O/J56VaPRujDfH+y/wBcLlVYhbUJ1KdlxtD8emJvrP/0qcu58QuIfkvo2ZucDAAA=" />
+<input type="hidden" name="If_0_29" value="T" />
+<input type="hidden" name="If_25" value="T" />
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAFVSPUwUQRSe3eMieGLgwKCFeIkJRhMWKqOhkbuLCXAc6IFGm8uwO9wNzM0sM7PHnoWBQi0otNDOxCssqbSxM7EyBktqf2LnT2uijW/2duVui8m++b73vu+9N/s/UVpJNFkTTYdT16kR32lgpYl0CNdUt5zFKCqKbc4E9lSJKn3b+nDzy8ELZqOREup3sSY1IVsaZUsbuImnGOa1qYqWlNdmSmjAlQQYXh4IQ12EkojgTAwX4fhPCDRlU+YGCMc84VboPdJbviiCNWbgDMAN2iArLZ9sofvIAkfrlJEybiTxSBLPcm9VsluYBQlkU8/82ZBE1ayraRN0Rrp08kIwgjkIjSaEIlU+w63uMmNUFerE3cyLMEaXfE0FN3C6hLJUXQcLy1jXK4QRF9qNkX5fUiFhzLGLlCqLXgNzHKZLJBgYVLTGYaYFIvVcYjsNO2KJjYHA9zqjjtFMfGFGaa5SoBBIFtFDX6PhPPU8InOLmAeY5Raohrdw0og7RtyJdrT37cnB4/OfbGTNo3TTdB1KNHREKgeNNSIf7j87m3n6ec9GKPRR57OhWjYiqi3mrMCWlMYNf+L04Xur8pZAxTmU5pgLFSayZvOOsVvf2LUW7ugzKVNvux8ha7Fwabodji8vt1WPfucp7Lx+N39x828fFC0mNk2fx6+9mnhz4/uDcxqlfG9dowsrdUlItSCaRFah/2olWGtQpWBd1TLZrjavTl92gGmSs8qcA3E746A7fKQbP42POblz+PzPLxC+mwj7lh9ljiJznuqp0tdbJd5v9mv75e/dR1c6M+myDxnprvy+1bJGY0ucUU5yZBL854789+jYUXQiGp2bGfzRDgdn1I7/D6AM6yLxAwAA" />
+<input type="hidden" name="If_0_31" value="T" />
+<input type="hidden" name="If_27" value="T" />
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAFVSMU8UQRSe3eMieGrgwKiJJCQmRk1YqEyMjdxdNMByGg802lzmdodjYHZmmJk99igMNjYUWmhnoiUxhMYfoLEyBktqJbFVe218s+zK3RaTffN9733fe292f6KiVmiyLToep4HXJtKLsDZEeYQbarreQhrVxAZnAofap9o8dL7cP9x/w1w06qPBABvSFqprUNlfxR08xTBvTzWMorx900dDgSLACCtAGO4h+CKFSxlcg+M/ITaUTdkbIJwIRdCgm6S/fE3ELWbhEsARjchiV5J19AQ54GiZMlLHUR6P5vEMD5cUe4BZnEMuDe2fC0lUzwSGdkBntEenIgQjmIPQWE6oUS0Z7vaWOUd1dYUEaxWRZOhdaajgFi76qEz1bbBwD5uVBmEkgHYzZFAqKhSMOXNR0HXRb2CWw3SJAgOnNW1zmGmVKDOb2y7CjlhuYyiW4dGoM7SUXdhR2qsCKMSKpfREGjRSoWFI1MQC5jFmE/PUwFs4Y8U9K+6lO9r+8WL/+aVvLnLmULFju04UGj4m1eOoRdSz3VfjpZfft12EEomOPheqlVOiXmfeImxJGxzJy+cPPjuNDwQqzqIix1zoJJe1m/es3ZXVp878I3OhYOttDCLkLFSvTb9Nxp2dj7pP/+gpbL3/NHd17e8AFK3lNm2fJ2/t/B7bPLyzZ1BBhssGXWnADBlpVkWHqGaLhk0dtyKqNeyrWScbzc6N6eseUG12WdtzKOvnIgiPHAtnb+PrhNo6eP3nFyg/zpWlI9PMMWTPs31VBmRPOLBUl32om0an0o6DUundVjLp7yH5Dx/NItKoAwAA" />
+<input type="hidden" name="If_0_33" value="T" />
+<input type="hidden" name="If_29" value="T" />
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAFVSQWsTQRSe3TTYGCttWlEPhYIoKLjtqSBSsElQ2qZRTFvRS5jsTtNpZ2emM7PJxoPWiwg96EFvgoInoRfxBwieROqxeFTBq/4Avfhmu2uTPQz75vve+7733uz9Qnmt0OW26Hic+l6bSC/E2hDlEW6o6XnLSVQVXc4EDnSNanPH+Xz7x/4r5qLxGhr2sSFtoXoGlWqbuIOnGebt6YZRlLev1lDBVwQYQRkIo32EmkjgYgpX4fhPiAxl0/YGCMcC4TfofTJYviqiFrNwEeCQhmSlJ8k2eoAccLROGanjMIvHs3ieB6uKrWEWZZBLA/vnQhLV876hHdAZ79MpC8EI5iA0kRGqVEuGe/1lTlNd2SD+VlnEKXpTGiq4hfM1VKL6Oli4hc1GgzDiQ7spMiwVFQrGnLrI6boYNLDAYbpEgYERTdscZlohyixktvOwI5bZKEQyOBx1ihbTCztKe5UDhUixhB5Lg8bKNAiImlrGPMJsaokaeAsnrbhnxb1kR7s/n+0/PffNRc4iynds17FCo0ekehS2iHq892Ky+Pz7rotQLNHh50K1UkLU28xbgS1pg0N54czBJ6fxgUDFBZTnmAsdZ7J28561u7H5yFm6a87mbL3uMELOcuXSzOt48u3aEz2gf/gUdt5/XLy49XcIilYzm7bP49fe3Vick2++GpSTwbpB51e6oumLDlHNFg2aOmqFVGtYVpOTbrNzZWbWA55NLWl7FtJmJkF17Eg1fRhfptTOwcs/v0H2XiYrHZlkTiB7nhqoMiT7wqHVuhxA3SQ6kbTrF0e6Mp6de7gj/wE2Yx5ipQMAAA==" />
+<input type="hidden" name="If_0_35" value="T" />
+<input type="hidden" name="If_31" value="T" />
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAFVSMWsUQRSe3cthklNJLhG1UANCUMFNKkFskssRSHI5xUsURTjmdieXSWZnJjOzlz0LiY0IKWKhnaA/INj4AwQr0Qg2qSxUsNVCMIU2vtnbNXdbDPvm+977vvfe7P5Aea3Q5aZoeZz6XpNIL8TaEOURbqhpe4tJVBabnAkc6ArV5rbz/ua3vRfMRSMV1O9jQ5pCtQ0qVtZwC08wzJsTNaMob16roAFfEWAEJSAMdREqIoELKVyG4z8hMpRN2BsgHAmEX6P3SW/5sogazMIFgEMakqW2JBvoAXLA0QplpIrDLB7J4mkeLCt2C7Mog1wa2D8Xkqie9g1tgc5Il05JCEYwB6HRjFCmWjLc7i5zkuqZVeKvl0ScoteloYJbOF9BRapnwcINbFZrhBEf2k2RfqmoUDDm1EVOV0WvgTkO0yUKDBzTtMlhpjNEmbnMdh52xDIbA5EMOqNO0UJ6YUdpr3KgECmW0GNp0HCJBgFRY4uYR5iNLVADb+G4FfesuJfsaPv7k72d819c5MyjfMt2HSs0dEiqRmGDqEe7z84Unn7ddhGKJep8LlQrJkS9wbwl2JI2OJTjp/bfObU3BCrOoTzHXOg4k7Wb96zd1bWHzsIdczpn6232I+QszlyafBmf/f35se7R7zyFrddv5y+u/+2DouXMpu1zcOrVh9LOvQsHBuVksGLQ+KyIVN0XLaLqDRrUddQIqdawrTonm/XW1ckrHhBtblHbcyDt5hzIDh/Kpi/j45ja2n/+5yfo3s10pSOTzFFkzxM9VfpkV9i3XJU9qJtER5N+/cLgwae4sPVrSv4D6UMVe6YDAAA=" />
+<input type="hidden" name="If_0_37" value="T" />
+<input type="hidden" name="If_33" value="T" />
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAFVSPUwUQRSe3eMUPCVwQNRCucRoookLiYnR2MhxMQGOw3Ag0YbM7Q53A3Mzy8zs3Z6FgUItKKTQQmMihSWdjZ2JlTFYUln4EzujrYk2vtnbhbstJvvm+977vvfe7P5CaSXR5apoOJy6TpX4Th0rTaRDuKa65cxGUUE0ORPYU0Wq9JL1cf7b3itmo6Ei6nWxJlUhWxpli6u4gccY5tWxspaUV28UUZ8rCTC8PBAGOghFEcGZGC7AcUAINGVj5gYIRz3hlul90l2+IIIKM3AG4Dqtk4WWT9bRA2SBoxXKSAnXk3goiSe4tyjZHcyCBLKpZ/5sSKJqwtW0ATpDHTp5IRjBHISGE0KBKp/hVmeZk1RN1oi7lhdhjM75mgpu4HQRZam6BRZuY10rE0ZcaDdGen1JhYQxxy5SqiS6DUxxmC6RYOCEolUOM50kUk8lttOwI5bY6At8rz3qGM3EF2aU5ioFCoFkET30NRrMU88jMjeLeYBZboZqeAv9Rtwx4k60o60f23tPzn2xkTWN0g3TdSjRwCGpFNQrRD7afXYm8/Trlo1Q6KP2Z0O1bERU68xZgC0pjev+hVP7H6zyOwIVp1CaYy5UmMiazTvGbm1105q5q0+nTL1mL0LW7OSl8Z1w9MVEqLr0209h48376Ytr/3qgaCGxafo8dvO5+vnw7Nt5jVK+t6LRaIV6y02qa57ETcyW4xEtN66PX3WAYZKyypx9cRs50Bs81IufxKec3Nh/+fc3CN5LBH3LjzKHkTlHuqqku6vEe81+33n9Z/PxtfYsOmxDxpGO/J7FkkYjc5xRTnKwtdzSQQddKnYUHY8G5mb689vhlc/nN/z/lmkQY+cDAAA=" />
+<input type="hidden" name="If_0_39" value="T" />
+<input type="hidden" name="If_35" value="T" />
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAFVSv08UQRSe3eMEPCVwYMTCZImJURMWEhKDMTFyXEyA5TAcaDQmZNgdjoHZ2WVm9tizMNBoQYGFdiZSECs6/wCNlTFY0tj4I7ZaaqKNb/Z25W6Lyb75vve+7703Bz9QXgo0XAvqNqeuXSOh7WOpiLAJV1Q17NkkKgebnAXYkw6V6q7xYf7r4Utmon4HdblYkVogGgoVnTVcxyMM89pIVQnKa9cd1O0KAgyvBITeFoITJHAhhctw/CdEirIRfQOETi9wq/QhaS9fDqJlpuECwD71yUIjJBvoETLA0QplpIL9LO7P4gnuLQp2B7Mog0zq6T8TkqiccBWtg05/i04pCBjBHIQGMkKZypDhRmuZs1ROrhJ3vRTEKToXKhpwDecdVKTyFli4jdVqlTDiQrsp0hUKGggYc+oiJytBu4EpDtMlAgyclrTGYaaTRKipzHYedsQyG91R6DVHnaKF9EKPUl/lQCESLKHHoUJ9Jep5RFizmEeYWTNUwVvo0eK2FreTHe18f3q4e+GziYxplK/rrmOBeo9JlchfJuLxwfPzhWdfdkyE4hA1PxOqFROi3GD2AmxJKuyHFweP3hvVNwQqTqE8xzyQcSarN29ru6tr28bMPXUup+ttdiFkzE5eGd2LrRufRmWbfvMpbL1+N315/W8HFC1nNnWfJ2++skq7Dy79UigXeisKDUHPS/NERss+lRKWtLTYHNJS/droVRs4Oq0o9dmdNjIEin3Hiumj+GiJraMXf36C5P1MMjTCJHMA6fNMW5UT7VXSzRa/7e3/3n4y3pxGi3HI6GzJ71isKDQ4xxnlxIIerHkyfNxEm5CZRKeSqbmFnv3xeGzMeRv+A1OEQtHsAwAA" />
+<input type="hidden" name="If_0_41" value="T" />
+<input type="hidden" name="If_37" value="T" />
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAFVTz08TQRSe3dJQrD+gYMSDyUYTI0YWTgbjBdqqAdpqLGjwQobdoR2Yzi4zs2XLwcBFDxz0oDcSOXjwQLz4B5h4MgaPnBXlqlcTvfBmuyttD5O++b73vm/ee7v3C6WlQKM1r2lz6tg14tsNLBURNuGKqpZdjqKit86Zh11ZolI9Nr48PNx/w0w0WEIZBytS80RLoVxpBTfxGMO8NlZVgvLa7RLqcwQBhpsHQn8HoeRFcDaGi3D8JwSKsjF9A4Re13OqdIN0ly96wRLTcBbgBm2QuZZP1tBTZICjZcpIBTeSeDCJp7g7L9gjzIIEMqmr/5mQROWUo2gTdAY7dPKexwjmIDSUEIpU+gy3OstcoLJQJ85q3gtj9L6vqMc1nC6hHJV3wcIDrOpVwogDz42RjC+oJ6DNsYuUrHjdBqY5dJcIMHBG0hqHnhaIUNOJ7TTMiCU2+gLfbbc6RrPxhW6lvkqBQiBYRA99hQby1HWJsMqYB5hZs1TBLpzV4rYWt6MZbR+93H9x5ZuJjBmUbupXhwL1n5AqQWOJiGd7ry9lX33fNhEKfdT+mVAtFxHlGrPnYEpS4YZ/dfjgs1H9SKDiNEpzzD0ZJrJ68ra2W1/ZMmYX1MWUrreeQcgoF66P74bWz9q47NJvr8Lmh08zI6v/eqBoMbGp33lqcie9cXjv/ZBCKd9dVmj4Dl8LqGgtzrd7s9i8NX7TBkizc1KffbH/yyA0cCIU78JXS2we7Pz9DUpPEiXf8KPMIaTP811VerurxAPN/dh9+2fr+US7CR1+ISPTkd8zX1FotMCwoMsUPjXYKmldmyNcz62qsArkDavcsqaEU4fltG17pEvdjKLTUQed7LmJd2HPwtGkfww1sxRp+AMAAA==" />
+<input type="hidden" name="If_0_43" value="T" />
+<input type="hidden" name="If_39" value="T" />
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAFVTz2sTQRSe3TQ0Mf5o04h6UCIFQcFtT6J4sWkQ06ZRTKropUx3p8m0szvbmdl004OkFz0UUUTFg2APHosI/gGCJ5F67FkrXhVvgl58s9m1SQ5D3nzfe983773d/oHSUqDzTd62PGpbTeJbLpaKCIt4iqqONRdFZb7mMY4dWaVS3TY+3dzbecVMNFZFGRsr0uSio1C+uozbeIJhrzlRV4J6zctVlLUFAYZTAsJIH6HKIzgXw2U4/hMCRdmEvgHCsMPtOl0ng+XLPFhkGs4B7FKXNDo+WUX3kAGOligjNewm8VgST3nOvGC3MAsSyKSO/mdCEpVTtqJt0Bnr0ylxzgj2QKiQEMpU+gx3+ssco3K6ReyVEg9j9LqvKPc0nK6iPJVXwcINrFp1wogNz42RjC8oF9Dm2EVK1viggYoH3SUCDByStOlBT6eJUJXEdhpmxBIb2cB3eq2O0Vx8oVupr1KgEAgW0UNfodESdRwiinPYCzArzlIFu3BYi1ta3IpmtPn98c6j8S8mMmZQuq1fHQo0sk+qBe4iEfe3n53MPf26aSIU+qj3M6FaPiLKVWY1YEpSYdc/c3z3o1F/T6BiBaU97HEZJrJ68pa221reMGbvqBMpXW8tg5AxN31ucis8/fDtLzmg31uF7rsPM2dX/g5B0XJiU7/zwJXK8JvC+t41hVK+s6TQKSWiBNniXC3A9gQubPpC+9LkBQsIOicv9ZmNXzEOcqP7cvFGfC6K7u7LPz9B726i5xt+lFlA+jw6UCUzWCUea/7b1uvfGw8u9lrR5xoysn35Q/M1+DgaPefFurYOmzAgYEbRwahVdu7Ik26IXjzv+v8ATDus6uEDAAA=" />
+<input type="hidden" name="If_0_45" value="T" />
+<input type="hidden" name="If_41" value="T" />
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAFVSTWgTQRSe3TTYNCptWvEHKkFFUHBbEETxYpOgpE3Tn7SKXuJ0d5pOOzsznZlNNx6kPWiFHvSg4EGwB4+9efGmeBKpx579wZvoVdCLM5tdm+xh2Dff9973vfdm5ydISwEuNFjTodh1Gog7PpQKCQdRhVXLmYyiElujhEFPVrBUt6yPs193XxIbDFZArwsVajDRUiBXWYZNOEIgbYzUlMC0cbUCMq5AmuEVNKG/g1BhEZyN4ZI+/hMChcmIudGEAx5za/ge6i5fYsECMXBWwz720VyLo1VwH1ja0SImqAr9JB5M4jHqzQtyE5IggWzsmT9bJ2E55irc1DqDHToFxgiCVAsNJYQSlpzAVmeZo1gWl5C7UmBhjE5xhRk1cLoCclhe1xamoVqqIYJc3W6M9HKBmdBjjl2kZJV1GyhTPV0ktIFDEjeonmkRCVVObKf1jkhiIxNwrz3qGM3GF2aU5iqlFQJBInrIFRgoYM9DIj8JaQBJfgIr/RYOG3HHiDvRjra+P9l9fPqzDaxxkG6arkMB+vdJ1cBfQOLhzrPh7NMvWzYAIQftz9bVchFRrhJnTm9JKujzs8f2Pli1t0hXLIM0hZTJMJE1m3eM3aXlDWvitjqeMvXWegGwJovnR7fDUxd378ou/fZTWH/9fvzcyt8eXbSU2DR99l3b9GZ+PDj5RoEU9xYVGC4r5M9qhXphaqY+3x5QvXll9JKjcZOSk+bMxE2c0WoD+2rxg/iUF+t7L/780nJ3Ejlu8ShzCJjzSFeVTHeVeKu5b9uvfm9sXm5PosO0zujryO+ZrypwosBm8tMCcSigeVz5GwH2EMEUyS4pO4oORjNzs/2PnofZBf8d/wfqdHGF6gMAAA==" />
+<input type="hidden" name="If_0_47" value="T" />
+<input type="hidden" name="If_43" value="T" />
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAFVSMW8TMRT2XRpoCKA0LYIOSBUIBEhcOlVCLDSJkNKmKZCWCoQUuXdu4tZnu7YvuTCgsLB0aAfYQPADuiAmJlAnhMpYMQISI7CxwIJ9uaPJDU/3/H1+3/fe8+5PkJYCXG2ytkOx6zQRd3woFRIOogqrrrMQZWXWoYRBT1axVCvWxzvf9l8SG4xXwagLFWoy0VUgX12HbVggkDYLdSUwbV6vgowrkGZ4RU3IDRCqLIKzMVzW4T8hUJgUzIkmHPWYW8cP0XD5MgtWiYGzGvaxj5a6HG2CR8DSjtYwQTXoJ/l4ks9Sb1mQu5AECWRjz/zZ+hKWs67Cba0zPqBTZIwgSLXQREIoY8kJ7A6WOY1lqYXcjSILY3SRK8yogdNVkMfyprZwC6pWHRHk6nZjZJQLzIQec+wiJWts2ECF6ukioQ2ckLhJ9UxLSKhKYjutd0QSG5mAe/1Rx2g2PjCjNEcprRAIEtFDrsBYEXseElMLkAaQTM1jpd/CSSPuGHEn2tHW95397fNfbGDNgXTbdB0KkDsk1QJ/FYknu8/OZp9+3bIBCDnof7aulo+IcpM4S3pLUkGfXzxz8MGqv0O6YgWkKaRMhoms2bxj7LbWH1vz99RkytTrjAJgLZSuTL8Kz31+3ZJD+v2n0HuzN3d54++ILlpObJo+j93o/bj0e2/7gQIp7q0pMFlRyF/BEjWKi7cbNdRptK9NzzgaM/S8NDETN3BBK40dKsWP4dOU6B08//NLS91PpLjFo5sTwMRTQ1UyfCAdWa7xIdSOsuNRi242N7MTHnnx9j3/ByPs1oSZAwAA" />
+<input type="hidden" name="If_0_49" value="T" />
+<input type="hidden" name="If_45" value="T" />
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAFVSv08UQRid3eMi5/kDDoyaaCQhIdHEhcrEaAHHRQMcB3qg0YYMu8MyMDczzMweeyQaaGwotNDORHuJjY2diZUxWBk6EyWx1T9AG7/Z25W7LSb7zXvzvff92PuF8lqhq6Foepz6Xkik18DaEOURbqhpebNJVBGbnAkc6CrV5r7z+e7h/ivmooEq6vWxIaFQLYNK1TXcxKMM83C0bhTl4Y0qKviKACMoA6Gvg1AVCVxM4Qoc/wmRoWzU3gDhWCD8Ot0i3ekrIlpmFi4C3KANstCSZAM9Rg44WqGM1HAjiweyeIIHi4rdwyzKIJcG9s+FR1RP+IY2QWegQ6csBCOYg9BgRqhQLRludaY5S/XkKvHXyyJO0TlpqOAWzldRiepbYGEem9U6YcSHclOkVyoqFLQ5dZHTNdFtYIpDd4kCAyc1DTn0dJIoM5XZzsOMWGajEMmg3eoULaYXtpX2KgcKkWIJPZYG9ZdpEBA1NIt5hNnQDDWwC6esuGfFvWRGuz+f7T8d/u4iZxrlm7bqWKG+I1ItaiwT9WTvxcXi8x+7LkKxRO3PhWylhKg3mLcAU9IGN+TIuYNPTv0DgYxTKM8xFzrOZO3kPWt3dW3HmXlgzudsvs1ehJzZyStjr+PhRzfndZd+exW2332cvrz+tweSVjKbts7j4ztfb78d3Do0KCeDFYMuzRPlw27jkCyV5+4sLbZbtNS8PnbNA4Z9VNL2LKRljIBe/5FeuhJfhtT2wcs/v0HwYSYoHZm8HET2PNOVpSA7wp7FmuxC3SQ6kRTqF09/ex9feLM1Lv8B8SUGCZ8DAAA=" />
+<input type="hidden" name="If_0_51" value="T" />
+<input type="hidden" name="If_47" value="T" />
+</div>
+		<table width="100%" height="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+			<tr>
+				<td valign="top" height="100%">
+					<!-- Page Content -->
+					<!-- Content Area -->
+					<table width="100%" cellspacing="0" cellpadding="0" border="0" height="100%">
+						<tr>
+							<td class="page_content" height="100%" valign="top">
+								<table width="100%" cellspacing="0" cellpadding="0" border="0">
+									<tr>
+										<td>
+											<!-- interface_elements -->
+											<table width="92%" border="0" align="center" cellpadding="0" cellspacing="0">
+												<tr>
+													<td class="td_space">&nbsp</td>
+												</tr>
+												<tr>
+													<td valign="left">
+														<table width="100%" cellpadding="0" cellspacing="0">
+															<tr>
+																<td valign="bottom" class="pageheader" align="left">Bidders Manual Kit - Open Source Software Link</td>
+																<td align="right" width="80"><a id="PageLink_13" title="Back" class="customButton_link" value="Back" href="/eprocure/app?page=Home&amp;service=page">Back</a></td>
+															</tr>
+														</table>
+													</td>
+												</tr>
+												
+												<tr>																									
+													<td class="td_space">&nbsp</td>
+												</tr>
+												
+												<span id="If_17">	
+													<tr>
+														<td>
+															
+
+<table border="0" cellpadding="0" width="100%" cellspacing="1" id="downloadtable" class="list_table">
+	
+																<tr class="list_header">
+																	<td width="10%">S.No</td>
+																	<td width="25%">Particulars </td>
+																	<td width="35%">Downloads</td>
+																	<td width="20%">Updated On</td>
+																	<td width="10%">File Size (in KB)</td>
+																</tr>																												
+																
+
+
+	<tr class="even" id="informal">
+		
+	     															<td align="left">1</td>
+																	<td align="left">Notice to Bidders</td>
+																	<span id="If_0_23">
+																		<td><a id="DirectLink" title="View" href="/eprocure/app?component=%24DirectLink&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=SJyj0hkopA8miq1mLQcY6SbfTBRLIRw3V7IIiwFP0XVQ%3D">notice_to_bidders_v906.pdf</a>
+																		<span id="If_19">
+																		<a id="DirectLink_0" onClick="return openPopUp(this, 'location=no, scrollbars=yes, toolbar=no, width=400, height=250, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes')" class="blue_link" href="/eprocure/app?component=%24DirectLink_0&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=ZH4sIAAAAAAAAAFVSz2sTQRSe3TTYGJU2rfgDhIAgKrgVBLF6sWkQ2qZRmlZRhDjdnabTTmamM7PpxoOkl3rooR70JujBY2%2F%2BAUJBEKnHnv2BVz0q6MU3m12b7GHYN9%2F33ve992bnB8pqhS41RMvj1PcaRHpNrA1RHuGGmrY3G0dlsc6ZwIGuUG3uOR%2Fnvu69Yi4aqaBBHxvSEKptUKGyglt4jGHeGKsZRXnjRgXlfEWAEZSAMNRDqIgYzidwGY7%2FhNBQNmZvgHAoEH6NPib95csiXGQWzgPcpE0y35ZkDT1BDjhaooxUcTONR9J4ggcLit3FLEwhlwb2z4Ukqid8Q1ugM9KjUxKCEcxBaDQllKmWDLd7y5ygenKZ%2BKslESXobWmo4BbOVlCB6ltg4Q42yzXCiA%2FtJsigVFQoGHPiIqOrot%2FAFIfpEgUGjmra4DDTSaLMVGo7CztiqY1cKIPuqBM0n1zYUdqrDCiEisX0SBo0XKJBQFRxFvMQs%2BIMNfAWjllxz4p78Y62vj%2Fb2z772UXONMq2bNeRQkMHpGrYXCRqc%2BfFmfzzL1suQpFE3c%2BFaoWYqNeYNw9b0gY35bmT%2Bx%2Bc2jsCFadQlmMudJTK2s171u7yyoYzc9%2Bcyth664MIObOTcyUZXX9%2FsaP79LtPofN2d%2FrC6t8BKFpObdo%2BD998FO5uPzz%2Fy6CMDJYMOs2FoT6pG1FfjLvX9db45asegJZf0PbMJR2Mg9TwgVTyGj4VVWf%2F5Z%2BfoPUg1ZKOjDNHkT2P91Vx%2BqskKy18e%2F3m98bTa90x9DiOMw7yBxaqsKlq7LpoRLG7M92n4MbRkXhOfj433omuZDeR%2FAeqnhVR3gMAAA%3D%3D"><img src="images/certificate.png" border="0" alt="Digital Signature"/></a>
+																		</span>
+																		</td>
+																	</span>
+																	
+																	<td>28-Apr-2018</td>
+																	<td align="right">131.68</td>
+																
+	</tr>
+
+	<tr class="odd" id="informal_0">
+		
+	     															<td align="left">2</td>
+																	<td align="left">Registration of Bidders</td>
+																	<span id="If_0_25">
+																		<td><a id="DirectLink_1" title="View" href="/eprocure/app?component=%24DirectLink&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=SKmBPKNBBVWh9ruyyQJipz6J%2FFhwu9tRen2KLXbe36d6nRpT64Jd7W7s4mHz2cC7K">Bidder_Registration_Manual_Updated_v906.pdf</a>
+																		<span id="If_21">
+																		<a id="DirectLink_0_0" onClick="return openPopUp(this, 'location=no, scrollbars=yes, toolbar=no, width=400, height=250, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes')" class="blue_link" href="/eprocure/app?component=%24DirectLink_0&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=ZH4sIAAAAAAAAAF1SPWgUQRid3cvhXU4luYvEH4QFQVBxk0oUEZLLISS5nCGXGLQ5JruTvUnmdiYzs5c9C0kaLVKYQjvBFGmEdFZWgoWIxDK1P1gJ2graOLM%2F3p1bDDvz3rz3vu%2Bbgx8gKzi46tG27WPH9hCzW1BIxG3kSyw79ly0q9BNn1DoiioWctn4sPDl8AUxQakKcg6UyKO8I0GxugbbcIxA3xurS45972YV5B2OFMMtK8JQD6FKI7iQwBW1%2FCMEEpMxfaIIx1zq1PED1C9focEK0XBBwS3cQosdhjbAQ2CoRKuYoBpspftSup%2F03SVO7kISpJCJXf1nqktYTDoSt5VPqcenTClB0FdGIymhggUjsNMrM4rFVBM562UaJugdJjH1NZytgiIWt1WEeSibdUSQo8pNkBzjmHLV5iRFRtRof4BpX3UXcRXghMCer3o6hbicTmNn1YxIGiMfMDdudYIWkgPdSn2UUQ4BJxE9ZBIMl7HrIm7NQT%2BAxJrFUr2Fk9rc1uZ2NKOdb7uHTy58MoExA7JtXXXIwVCXVAtaK4g%2FOnh2vvD0844JQMhA%2FJlKrRgRxQaxF9WUhIQtdvH00Xuj%2FgYpxWmQ9aFPRZja6snbOm5zbduYvSfPZLTeZg4AY27q8vheeG73%2B7zo84%2BfwtartzOX1v8MKNFKGlPXOTjxcmN58BbblyDD3FUJrsQ1NxaQp54yh3pOjbgBjaW4XY32jfFrtmJrgaLQaz4p6azyHu56J8%2Fjo8W3jp7%2F%2FqnM76fmzGDRzRGg11N9Kma%2FSjLj4te9%2FV%2Fbj6%2FHfekpIbrRvT%2BwVJNgtDe%2FRVetuCzxn4%2FeHY%2Fa5xTy76zQel2aYH8BMY8DhvUDAAA%3D"><img src="images/certificate.png" border="0" alt="Digital Signature"/></a>
+																		</span>
+																		</td>
+																	</span>
+																	
+																	<td>28-Apr-2018</td>
+																	<td align="right">3256.67</td>
+																
+	</tr>
+
+	<tr class="even" id="informal_1">
+		
+	     															<td align="left">3</td>
+																	<td align="left">Bidders Manual for Tender Cum Auction</td>
+																	<span id="If_0_27">
+																		<td><a id="DirectLink_2" title="View" href="/eprocure/app?component=%24DirectLink&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=SdBkeXCSPGF%2FlMBbn3gTCx4Rv2NvnSGTmPRFbx7W1KJBGZNzoh8X49GHJNN6J6UGIU0qPRCf0Fxdx%0AaSQaOAimoy5z0%2BwCIVio2enKA1K1%2Fnc%3D">Instructions_to_Bidders_for_Tender_Cum_Auction_18_06_2021.pdf</a>
+																		<span id="If_23">
+																		<a id="DirectLink_0_1" onClick="return openPopUp(this, 'location=no, scrollbars=yes, toolbar=no, width=400, height=250, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes')" class="blue_link" href="/eprocure/app?component=%24DirectLink_0&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=ZH4sIAAAAAAAAAFVSz2sTQRid3RhsDUqbVNRDISCKgm7aHqQggk2DkDatYqqiCMt0d5pOO5mZzsymSQ%2BSXvRQsB70VlDEY2%2F%2BAYJeROqxZ3%2FgUb2JoBe%2FSXZtsodhZ96b9733fbP7A6W1QhdrouFxGng1Ir061oYoj3BDTcub6%2BxKYp0zgUNdodrccT7c%2FLL3nLkoV0EDATakJlTLoGxlBTdwgWFeK1SNorx2uYIGA0WAERaBMNRDqIgOnInhEiz%2FCZGhrGBPgHA4FEGVbpB%2B%2BZKIFpmFMwDXaZ0stCRZQw%2BQA46WKCPzuJ7sc8l%2Bioe3FLuNWZRALg3tnwuXqJ4KDG1AnVxPnaIQjGAOhUYSQolqyXCrV%2BYE1dPLJFgtimaMXpeGCm7hdAVlqb4GFm5gs1wljAQQN0YGpKJCQZtjFyk9L%2FoNlDl0lygwcFTTGoeeThNlyontNMyIJTYGIxl2Wx2jmfjAttIepaBCpFiH3pQGDRdpGBKVn8M8wiw%2FSw28hWO2uGeLe50ZbX17srd9%2BpOLnBmUbtjUTYWGDkjzUX2RqIe7z0YzTz9vuQg1Jep%2BLqhlO0S9xrwFmJI2uC7Pntx%2F71TfEFAsozTHXOhmUtZO3rN2l1c2ndm75lTK6q0PIORsjD7ebjcL34eR7qvffQrt129nzq%2F%2BPQSipcSmzXnkavvl9v1zv94ZlJLhkkFXylwbFQV2Pto3wu%2F2QPtLQvkLhMO%2FPx3V%2FakuxR%2Bf9Mcu%2BRNjE%2BMe3LeSWW3XwTjkDrgZPnATP5iPedXe3%2FnzE%2BzcS%2BxIR3ZujiC7Hu9TcftV4qlnv7549Xvz0WS3Uz2h4Eaq5%2F7h3AWDzsRBkmlCnnw3Tx7y5OM8Usp%2FMTCIPPQDAAA%3D"><img src="images/certificate.png" border="0" alt="Digital Signature"/></a>
+																		</span>
+																		</td>
+																	</span>
+																	
+																	<td>18-Jun-2021</td>
+																	<td align="right">532.32</td>
+																
+	</tr>
+
+	<tr class="odd" id="informal_2">
+		
+	     															<td align="left">4</td>
+																	<td align="left">Uploading of My Documents</td>
+																	<span id="If_0_29">
+																		<td><a id="DirectLink_3" title="View" href="/eprocure/app?component=%24DirectLink&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=S%2Fyzvv%2Frl78hvNCzHY%2BL7l6dGlPrgl3tbuziYfPZwLso%3D">MyDocument_Updated_v906.pdf</a>
+																		<span id="If_25">
+																		<a id="DirectLink_0_2" onClick="return openPopUp(this, 'location=no, scrollbars=yes, toolbar=no, width=400, height=250, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes')" class="blue_link" href="/eprocure/app?component=%24DirectLink_0&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=ZH4sIAAAAAAAAAFVTPWgUQRSe3cthklNJLhETonIgCCpuUoliYy6HkOTu%2FLmcok2Y7E4uk8zuTGZmL3uCkhRqkUJB7QRTWEkKwcZOsBKJZSoLf7BUW0Eb3%2Bztmrsrhnvzfe9933tvdvsnyiqJzjR40wmo6zSIcHysNJEOCTTVLacSRyW%2BFjCOPVWmSt%2BwPlz7uvOc2WiojHpdrEmDy5ZG%2BfIybuJxhoPGeE1LGjQulFGfKwkwvCIQBjoIZR7DuQQuwfGfEGrKxs0NEPZ53K3R26S7fImHC8zAOYB96pO5liCr6C6ywNEiZaSK%2FTQeSuPJwKtLdh2zMIVs6pl%2FNiRRNelq2gSdoQ6dIueM4ACEhlNCiSrBcKuzzGGqppaIu1LkUYJeFprywMDZMspTdQksXMF6qUYYcaHdBOkVknIJY05cZFSVdxuYDmC6RIKBA4o2ApjpFJF6OrWdhR2x1EZfKLz2qBM0l1yYUZqrDCiEksX0SGg0WKSeR2ShgoMQs8Is1fAWDhpxx4g78Y42vz%2FaeXj8s42sGZRtmq4jiQb2SNXQXyDy%2FvbTo7knXzZthCKB2j8bquVjolplzhxsSWnsixMju%2B%2Bt2lsCFadRNsABV1EqazbvGLtLyxvW7E09mjH11noRsipTpya2oiM3d0ZUl377Kay%2FfjdzcuVvDxQtpTZNn%2F0XH7%2B8d%2BzN1R8aZYS3qNFYpVXibujD856vt8cz3zw%2FcdYB1CTklTn7khbGQGtwTyt5Dh8Lcn332Z9fIHYrFROWiDOHkTkPdVXJdFdJdpr%2FtvXi98aDc%2B05dFiGjJ6O%2FJ56VaPRujDfH%2By%2FwBcLlVYhbUJ1KdlxtD8emJvrP%2F0qcu58QuIfkvo2ZucDAAA%3D"><img src="images/certificate.png" border="0" alt="Digital Signature"/></a>
+																		</span>
+																		</td>
+																	</span>
+																	
+																	<td>28-Apr-2018</td>
+																	<td align="right">1258.63</td>
+																
+	</tr>
+
+	<tr class="even" id="informal_3">
+		
+	     															<td align="left">5</td>
+																	<td align="left">Online e-Bid Submission</td>
+																	<span id="If_0_31">
+																		<td><a id="DirectLink_4" title="View" href="/eprocure/app?component=%24DirectLink&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=SW7DoEz7T3IARlQDoaE50uEvlSlp49siP34%2FuBNSYauPaLcAtzVJc5BpCrkbE3pDM">Three_Cover_Bid_Submission_New_v906.pdf</a>
+																		<span id="If_27">
+																		<a id="DirectLink_0_3" onClick="return openPopUp(this, 'location=no, scrollbars=yes, toolbar=no, width=400, height=250, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes')" class="blue_link" href="/eprocure/app?component=%24DirectLink_0&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=ZH4sIAAAAAAAAAFVSPUwUQRSe3eMieGLgwKCFeIkJRhMWKqOhkbuLCXAc6IFGm8uwO9wNzM0sM7PHnoWBQi0otNDOxCssqbSxM7EyBktqf2LnT2uijW%2F2duVui8m%2B%2Bb73vu%2B9N%2Fs%2FUVpJNFkTTYdT16kR32lgpYl0CNdUt5zFKCqKbc4E9lSJKn3b%2BnDzy8ELZqOREup3sSY1IVsaZUsbuImnGOa1qYqWlNdmSmjAlQQYXh4IQ12EkojgTAwX4fhPCDRlU%2BYGCMc84VboPdJbviiCNWbgDMAN2iArLZ9sofvIAkfrlJEybiTxSBLPcm9VsluYBQlkU8%2F82ZBE1ayraRN0Rrp08kIwgjkIjSaEIlU%2Bw63uMmNUFerE3cyLMEaXfE0FN3C6hLJUXQcLy1jXK4QRF9qNkX5fUiFhzLGLlCqLXgNzHKZLJBgYVLTGYaYFIvVcYjsNO2KJjYHA9zqjjtFMfGFGaa5SoBBIFtFDX6PhPPU8InOLmAeY5Raohrdw0og7RtyJdrT37cnB4%2FOfbGTNo3TTdB1KNHREKgeNNSIf7j87m3n6ec9GKPRR57OhWjYiqi3mrMCWlMYNf%2BL04Xur8pZAxTmU5pgLFSayZvOOsVvf2LUW7ugzKVNvux8ha7Fwabodji8vt1WPfucp7Lx%2BN39x828fFC0mNk2fx6%2B9mnhz4%2FuDcxqlfG9dowsrdUlItSCaRFah%2F2olWGtQpWBd1TLZrjavTl92gGmSs8qcA3E746A7fKQbP42POblz%2BPzPLxC%2Bmwj7lh9ljiJznuqp0tdbJd5v9mv75e%2FdR1c6M%2BmyDxnprvy%2B1bJGY0ucUU5yZBL854789%2BjYUXQiGp2bGfzRDgdn1I7%2FD6AM6yLxAwAA"><img src="images/certificate.png" border="0" alt="Digital Signature"/></a>
+																		</span>
+																		</td>
+																	</span>
+																	
+																	<td>28-Apr-2018</td>
+																	<td align="right">4646.72</td>
+																
+	</tr>
+
+	<tr class="odd" id="informal_4">
+		
+	     															<td align="left"></td>
+																	<td align="left"></td>
+																	<span id="If_0_33">
+																		<td><a id="DirectLink_5" title="View" href="/eprocure/app?component=%24DirectLink&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=SZ1R%2FCg3I7izQW3OmM8lnxCGitPWodrERVypLgPHQnpgC0yhl%2F%2BYci5HwiZ1M0Ur5">Single_Cover_bid_submission_New_v906.pdf</a>
+																		<span id="If_29">
+																		<a id="DirectLink_0_4" onClick="return openPopUp(this, 'location=no, scrollbars=yes, toolbar=no, width=400, height=250, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes')" class="blue_link" href="/eprocure/app?component=%24DirectLink_0&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=ZH4sIAAAAAAAAAFVSMU8UQRSe3eMieGrgwKiJJCQmRk1YqEyMjdxdNMByGg802lzmdodjYHZmmJk99igMNjYUWmhnoiUxhMYfoLEyBktqJbFVe218s%2BzK3RaTffN9733fe292f6KiVmiyLToep4HXJtKLsDZEeYQbarreQhrVxAZnAofap9o8dL7cP9x%2Fw1w06qPBABvSFqprUNlfxR08xTBvTzWMorx900dDgSLACCtAGO4h%2BCKFSxlcg%2BM%2FITaUTdkbIJwIRdCgm6S%2FfE3ELWbhEsARjchiV5J19AQ54GiZMlLHUR6P5vEMD5cUe4BZnEMuDe2fC0lUzwSGdkBntEenIgQjmIPQWE6oUS0Z7vaWOUd1dYUEaxWRZOhdaajgFi76qEz1bbBwD5uVBmEkgHYzZFAqKhSMOXNR0HXRb2CWw3SJAgOnNW1zmGmVKDOb2y7CjlhuYyiW4dGoM7SUXdhR2qsCKMSKpfREGjRSoWFI1MQC5jFmE%2FPUwFs4Y8U9K%2B6lO9r%2B8WL%2F%2BaVvLnLmULFju04UGj4m1eOoRdSz3VfjpZfft12EEomOPheqlVOiXmfeImxJGxzJy%2BcPPjuNDwQqzqIix1zoJJe1m%2Fes3ZXVp878I3OhYOttDCLkLFSvTb9Nxp2dj7pP%2F%2BgpbL3%2FNHd17e8AFK3lNm2fJ2%2Ft%2FB7bPLyzZ1BBhssGXWnADBlpVkWHqGaLhk0dtyKqNeyrWScbzc6N6eseUG12WdtzKOvnIgiPHAtnb%2BPrhNo6eP3nFyg%2FzpWlI9PMMWTPs31VBmRPOLBUl32om0an0o6DUundVjLp7yH5Dx%2FNItKoAwAA"><img src="images/certificate.png" border="0" alt="Digital Signature"/></a>
+																		</span>
+																		</td>
+																	</span>
+																	
+																	<td>28-Apr-2018</td>
+																	<td align="right">3191.54</td>
+																
+	</tr>
+
+	<tr class="even" id="informal_5">
+		
+	     															<td align="left"></td>
+																	<td align="left"></td>
+																	<span id="If_0_35">
+																		<td><a id="DirectLink_6" title="View" href="/eprocure/app?component=%24DirectLink&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=STZSgR0GKd3V7S1sNnkNkEK22Cb3jwy21OJpGHm0IdfJmvjkuCcGKM7kjNJwn1sz9">Two_cover_bid_submission_new_v906.pdf</a>
+																		<span id="If_31">
+																		<a id="DirectLink_0_5" onClick="return openPopUp(this, 'location=no, scrollbars=yes, toolbar=no, width=400, height=250, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes')" class="blue_link" href="/eprocure/app?component=%24DirectLink_0&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=ZH4sIAAAAAAAAAFVSQWsTQRSe3TTYGCttWlEPhYIoKLjtqSBSsElQ2qZRTFvRS5jsTtNpZ2emM7PJxoPWiwg96EFvgoInoRfxBwieROqxeFTBq%2F4Avfhmu2uTPQz75vve%2B7733uz9Qnmt0OW26Hic%2Bl6bSC%2FE2hDlEW6o6XnLSVQVXc4EDnSNanPH%2BXz7x%2F4r5qLxGhr2sSFtoXoGlWqbuIOnGebt6YZRlLev1lDBVwQYQRkIo32EmkjgYgpX4fhPiAxl0%2FYGCMcC4TfofTJYviqiFrNwEeCQhmSlJ8k2eoAccLROGanjMIvHs3ieB6uKrWEWZZBLA%2FvnQhLV876hHdAZ79MpC8EI5iA0kRGqVEuGe%2F1lTlNd2SD%2BVlnEKXpTGiq4hfM1VKL6Oli4hc1GgzDiQ7spMiwVFQrGnLrI6boYNLDAYbpEgYERTdscZlohyixktvOwI5bZKEQyOBx1ihbTCztKe5UDhUixhB5Lg8bKNAiImlrGPMJsaokaeAsnrbhnxb1kR7s%2Fn%2B0%2FPffNRc4iynds17FCo0ekehS2iHq892Ky%2BPz7rotQLNHh50K1UkLU28xbgS1pg0N54czBJ6fxgUDFBZTnmAsdZ7J28561u7H5yFm6a87mbL3uMELOcuXSzOt48u3aEz2gf%2FgUdt5%2FXLy49XcIilYzm7bP49fe3Vick2%2B%2BGpSTwbpB51e6oumLDlHNFg2aOmqFVGtYVpOTbrNzZWbWA55NLWl7FtJmJkF17Eg1fRhfptTOwcs%2Fv0H2XiYrHZlkTiB7nhqoMiT7wqHVuhxA3SQ6kbTrF0e6Mp6de7gj%2FwE2Yx5ipQMAAA%3D%3D"><img src="images/certificate.png" border="0" alt="Digital Signature"/></a>
+																		</span>
+																		</td>
+																	</span>
+																	
+																	<td>28-Apr-2018</td>
+																	<td align="right">4423.29</td>
+																
+	</tr>
+
+	<tr class="odd" id="informal_6">
+		
+	     															<td align="left"></td>
+																	<td align="left"></td>
+																	<span id="If_0_37">
+																		<td><a id="DirectLink_7" title="View" href="/eprocure/app?component=%24DirectLink&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=Su6dVJsukNF76E4GKmdNC%2BNCbPiJnv7%2B2a9uzUXDEk%2BufnaTruLVusYH%2B9o4siOiz">Four_cover_bid_submission_new_v906.pdf</a>
+																		<span id="If_33">
+																		<a id="DirectLink_0_6" onClick="return openPopUp(this, 'location=no, scrollbars=yes, toolbar=no, width=400, height=250, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes')" class="blue_link" href="/eprocure/app?component=%24DirectLink_0&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=ZH4sIAAAAAAAAAFVSMWsUQRSe3cthklNJLhG1UANCUMFNKkFskssRSHI5xUsURTjmdieXSWZnJjOzlz0LiY0IKWKhnaA%2FINj4AwQr0Qg2qSxUsNVCMIU2vtnbNXdbDPvm%2B977vvfe7P5Aea3Q5aZoeZz6XpNIL8TaEOURbqhpe4tJVBabnAkc6ArV5rbz%2Fua3vRfMRSMV1O9jQ5pCtQ0qVtZwC08wzJsTNaMob16roAFfEWAEJSAMdREqIoELKVyG4z8hMpRN2BsgHAmEX6P3SW%2F5sogazMIFgEMakqW2JBvoAXLA0QplpIrDLB7J4mkeLCt2C7Mog1wa2D8Xkqie9g1tgc5Il05JCEYwB6HRjFCmWjLc7i5zkuqZVeKvl0ScoteloYJbOF9BRapnwcINbFZrhBEf2k2RfqmoUDDm1EVOV0WvgTkO0yUKDBzTtMlhpjNEmbnMdh52xDIbA5EMOqNO0UJ6YUdpr3KgECmW0GNp0HCJBgFRY4uYR5iNLVADb%2BG4FfesuJfsaPv7k72d819c5MyjfMt2HSs0dEiqRmGDqEe7z84Unn7ddhGKJep8LlQrJkS9wbwl2JI2OJTjp%2FbfObU3BCrOoTzHXOg4k7Wb96zd1bWHzsIdczpn6232I%2BQszlyafBmf%2Ff35se7R7zyFrddv5y%2Bu%2F%2B2DouXMpu1zcOrVh9LOvQsHBuVksGLQ%2BKyIVN0XLaLqDRrUddQIqdawrTonm%2FXW1ckrHhBtblHbcyDt5hzIDh%2FKpi%2Fj45ja2n%2F%2B5yfo3s10pSOTzFFkzxM9VfpkV9i3XJU9qJtER5N%2B%2FcLgwae4sPVrSv4D6UMVe6YDAAA%3D"><img src="images/certificate.png" border="0" alt="Digital Signature"/></a>
+																		</span>
+																		</td>
+																	</span>
+																	
+																	<td>28-Apr-2018</td>
+																	<td align="right">3941.63</td>
+																
+	</tr>
+
+	<tr class="even" id="informal_7">
+		
+	     															<td align="left">6</td>
+																	<td align="left">Online Bid Withdrawal</td>
+																	<span id="If_0_39">
+																		<td><a id="DirectLink_8" title="View" href="/eprocure/app?component=%24DirectLink&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=S2dScIQTNj%2Bij3bwK1MuGASx0gdcqbwriKXQ3YxVUNtFOBs2ZFyRol7ffLNaV6a1p">bid_withdrawal_updated_v906.pdf</a>
+																		<span id="If_35">
+																		<a id="DirectLink_0_7" onClick="return openPopUp(this, 'location=no, scrollbars=yes, toolbar=no, width=400, height=250, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes')" class="blue_link" href="/eprocure/app?component=%24DirectLink_0&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=ZH4sIAAAAAAAAAFVSPUwUQRSe3eMUPCVwQNRCucRoookLiYnR2MhxMQGOw3Ag0YbM7Q53A3Mzy8zs3Z6FgUItKKTQQmMihSWdjZ2JlTFYUln4EzujrYk2vtnbhbstJvvm%2B977vvfe7P5CaSXR5apoOJy6TpX4Th0rTaRDuKa65cxGUUE0ORPYU0Wq9JL1cf7b3itmo6Ei6nWxJlUhWxpli6u4gccY5tWxspaUV28UUZ8rCTC8PBAGOghFEcGZGC7AcUAINGVj5gYIRz3hlul90l2%2BIIIKM3AG4Dqtk4WWT9bRA2SBoxXKSAnXk3goiSe4tyjZHcyCBLKpZ%2F5sSKJqwtW0ATpDHTp5IRjBHISGE0KBKp%2FhVmeZk1RN1oi7lhdhjM75mgpu4HQRZam6BRZuY10rE0ZcaDdGen1JhYQxxy5SqiS6DUxxmC6RYOCEolUOM50kUk8lttOwI5bY6At8rz3qGM3EF2aU5ioFCoFkET30NRrMU88jMjeLeYBZboZqeAv9Rtwx4k60o60f23tPzn2xkTWN0g3TdSjRwCGpFNQrRD7afXYm8%2FTrlo1Q6KP2Z0O1bERU68xZgC0pjev%2BhVP7H6zyOwIVp1CaYy5UmMiazTvGbm1105q5q0%2BnTL1mL0LW7OSl8Z1w9MVEqLr0209h48376Ytr%2F3qgaCGxafo8dvO5%2Bvnw7Nt5jVK%2Bt6LRaIV6y02qa57ETcyW4xEtN66PX3WAYZKyypx9cRs50Bs81IufxKec3Nh%2F%2Bfc3CN5LBH3LjzKHkTlHuqqku6vEe81%2B33n9Z%2FPxtfYsOmxDxpGO%2FJ7FkkYjc5xRTnKwtdzSQQddKnYUHY8G5mb689vhlc%2FnN%2Fz%2FlmkQY%2BcDAAA%3D"><img src="images/certificate.png" border="0" alt="Digital Signature"/></a>
+																		</span>
+																		</td>
+																	</span>
+																	
+																	<td>28-Apr-2018</td>
+																	<td align="right">1628.98</td>
+																
+	</tr>
+
+	<tr class="odd" id="informal_8">
+		
+	     															<td align="left">7</td>
+																	<td align="left">Online Bid Re-submission</td>
+																	<span id="If_0_41">
+																		<td><a id="DirectLink_9" title="View" href="/eprocure/app?component=%24DirectLink&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=SGvpW1gx9yQCeKyE9LRI67xtYjhiL%2BUZlr9BbL0bqBJrwoMR7Lfam6dYdHW5kRJ5%2B">Bid_Resubmission_Updated_v906.pdf</a>
+																		<span id="If_37">
+																		<a id="DirectLink_0_8" onClick="return openPopUp(this, 'location=no, scrollbars=yes, toolbar=no, width=400, height=250, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes')" class="blue_link" href="/eprocure/app?component=%24DirectLink_0&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=ZH4sIAAAAAAAAAFVSv08UQRSe3eMEPCVwYMTCZImJURMWEhKDMTFyXEyA5TAcaDQmZNgdjoHZ2WVm9tizMNBoQYGFdiZSECs6%2FwCNlTFY0tj4I7ZaaqKNb%2FZ25W6Lyb75vve%2B7703Bz9QXgo0XAvqNqeuXSOh7WOpiLAJV1Q17NkkKgebnAXYkw6V6q7xYf7r4Utmon4HdblYkVogGgoVnTVcxyMM89pIVQnKa9cd1O0KAgyvBITeFoITJHAhhctw%2FCdEirIRfQOETi9wq%2FQhaS9fDqJlpuECwD71yUIjJBvoETLA0QplpIL9LO7P4gnuLQp2B7Mog0zq6T8TkqiccBWtg05%2Fi04pCBjBHIQGMkKZypDhRmuZs1ROrhJ3vRTEKToXKhpwDecdVKTyFli4jdVqlTDiQrsp0hUKGggYc%2BoiJytBu4EpDtMlAgyclrTGYaaTRKipzHYedsQyG91R6DVHnaKF9EKPUl%2FlQCESLKHHoUJ9Jep5RFizmEeYWTNUwVvo0eK2FreTHe18f3q4e%2BGziYxplK%2FrrmOBeo9JlchfJuLxwfPzhWdfdkyE4hA1PxOqFROi3GD2AmxJKuyHFweP3hvVNwQqTqE8xzyQcSarN29ru6tr28bMPXUup%2BttdiFkzE5eGd2LrRufRmWbfvMpbL1%2BN315%2FW8HFC1nNnWfJ2%2B%2Bskq7Dy79UigXeisKDUHPS%2FNERss%2BlRKWtLTYHNJS%2FdroVRs4Oq0o9dmdNjIEin3Hiumj%2BGiJraMXf36C5P1MMjTCJHMA6fNMW5UT7VXSzRa%2F7e3%2F3n4y3pxGi3HI6GzJ71isKDQ4xxnlxIIerHkyfNxEm5CZRKeSqbmFnv3xeGzMeRv%2BA1OEQtHsAwAA"><img src="images/certificate.png" border="0" alt="Digital Signature"/></a>
+																		</span>
+																		</td>
+																	</span>
+																	
+																	<td>28-Apr-2018</td>
+																	<td align="right">2832.13</td>
+																
+	</tr>
+
+	<tr class="even" id="informal_9">
+		
+	     															<td align="left">8</td>
+																	<td align="left">Clarifications (Tender Status, My Archive...)</td>
+																	<span id="If_0_43">
+																		<td><a id="DirectLink_10" title="View" href="/eprocure/app?component=%24DirectLink&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=S%2Ft9Rxi2oBMCu5ZYtUo6u0QukjeAthyLyAFtqPrAAQtA%3D">Enquiry_Updated_v906.pdf</a>
+																		<span id="If_39">
+																		<a id="DirectLink_0_9" onClick="return openPopUp(this, 'location=no, scrollbars=yes, toolbar=no, width=400, height=250, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes')" class="blue_link" href="/eprocure/app?component=%24DirectLink_0&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=ZH4sIAAAAAAAAAFVTz08TQRSe3dJQrD%2BgYMSDyUYTI0YWTgbjBdqqAdpqLGjwQobdoR2Yzi4zs2XLwcBFDxz0oDcSOXjwQLz4B5h4MgaPnBXlqlcTvfBmuyttD5O%2B%2Bb73vm%2Fee7v3C6WlQKM1r2lz6tg14tsNLBURNuGKqpZdjqKit86Zh11ZolI9Nr48PNx%2Fw0w0WEIZBytS80RLoVxpBTfxGMO8NlZVgvLa7RLqcwQBhpsHQn8HoeRFcDaGi3D8JwSKsjF9A4Re13OqdIN0ly96wRLTcBbgBm2QuZZP1tBTZICjZcpIBTeSeDCJp7g7L9gjzIIEMqmr%2F5mQROWUo2gTdAY7dPKexwjmIDSUEIpU%2Bgy3OstcoLJQJ85q3gtj9L6vqMc1nC6hHJV3wcIDrOpVwogDz42RjC%2BoJ6DNsYuUrHjdBqY5dJcIMHBG0hqHnhaIUNOJ7TTMiCU2%2BgLfbbc6RrPxhW6lvkqBQiBYRA99hQby1HWJsMqYB5hZs1TBLpzV4rYWt6MZbR%2B93H9x5ZuJjBmUbupXhwL1n5AqQWOJiGd7ry9lX33fNhEKfdT%2BmVAtFxHlGrPnYEpS4YZ%2Fdfjgs1H9SKDiNEpzzD0ZJrJ68ra2W1%2FZMmYX1MWUrreeQcgoF66P74bWz9q47NJvr8Lmh08zI6v%2FeqBoMbGp33lqcie9cXjv%2FZBCKd9dVmj4Dl8LqGgtzrd7s9i8NX7TBkizc1KffbH%2FyyA0cCIU78JXS2we7Pz9DUpPEiXf8KPMIaTP811VerurxAPN%2Fdh9%2B2fr%2BUS7CR1%2BISPTkd8zX1FotMCwoMsUPjXYKmldmyNcz62qsArkDavcsqaEU4fltG17pEvdjKLTUQed7LmJd2HPwtGkfww1sxRp%2BAMAAA%3D%3D"><img src="images/certificate.png" border="0" alt="Digital Signature"/></a>
+																		</span>
+																		</td>
+																	</span>
+																	
+																	<td>28-Apr-2018</td>
+																	<td align="right">1793.37</td>
+																
+	</tr>
+
+	<tr class="odd" id="informal_10">
+		
+	     															<td align="left">9</td>
+																	<td align="left">Trouble Shooting</td>
+																	<span id="If_0_45">
+																		<td><a id="DirectLink_11" title="View" href="/eprocure/app?component=%24DirectLink&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=SADjuCi66QgSlclF9KSIEpPEvUpEI%2B6wNN7dDo6Gr98EDzJHiODez43KCpIdOomMN">troubleshoot_document_v906.pdf</a>
+																		<span id="If_41">
+																		<a id="DirectLink_0_10" onClick="return openPopUp(this, 'location=no, scrollbars=yes, toolbar=no, width=400, height=250, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes')" class="blue_link" href="/eprocure/app?component=%24DirectLink_0&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=ZH4sIAAAAAAAAAFVTz2sTQRSe3TQ0Mf5o04h6UCIFQcFtT6J4sWkQ06ZRTKropUx3p8m0szvbmdl004OkFz0UUUTFg2APHosI%2FgGCJ5F67FkrXhVvgl58s9m1SQ5D3nzfe983773d%2FoHSUqDzTd62PGpbTeJbLpaKCIt4iqqONRdFZb7mMY4dWaVS3TY%2B3dzbecVMNFZFGRsr0uSio1C%2BuozbeIJhrzlRV4J6zctVlLUFAYZTAsJIH6HKIzgXw2U4%2FhMCRdmEvgHCsMPtOl0ng%2BXLPFhkGs4B7FKXNDo%2BWUX3kAGOligjNewm8VgST3nOvGC3MAsSyKSO%2FmdCEpVTtqJt0Bnr0ylxzgj2QKiQEMpU%2Bgx3%2Bssco3K6ReyVEg9j9LqvKPc0nK6iPJVXwcINrFp1wogNz42RjC8oF9Dm2EVK1viggYoH3SUCDByStOlBT6eJUJXEdhpmxBIb2cB3eq2O0Vx8oVupr1KgEAgW0UNfodESdRwiinPYCzArzlIFu3BYi1ta3IpmtPn98c6j8S8mMmZQuq1fHQo0sk%2BqBe4iEfe3n53MPf26aSIU%2Bqj3M6FaPiLKVWY1YEpSYdc%2Fc3z3o1F%2FT6BiBaU97HEZJrJ68pa221reMGbvqBMpXW8tg5AxN31ucis8%2FfDtLzmg31uF7rsPM2dX%2Fg5B0XJiU7%2FzwJXK8JvC%2Bt41hVK%2Bs6TQKSWiBNniXC3A9gQubPpC%2B9LkBQsIOicv9ZmNXzEOcqP7cvFGfC6K7u7LPz9B726i5xt%2BlFlA%2Bjw6UCUzWCUea%2F7b1uvfGw8u9lrR5xoysn35Q%2FM1%2BDgaPefFurYOmzAgYEbRwahVdu7Ik26IXjzv%2Bv8ATDus6uEDAAA%3D"><img src="images/certificate.png" border="0" alt="Digital Signature"/></a>
+																		</span>
+																		</td>
+																	</span>
+																	
+																	<td>28-Apr-2018</td>
+																	<td align="right">50.06</td>
+																
+	</tr>
+
+	<tr class="even" id="informal_11">
+		
+	     															<td align="left">10</td>
+																	<td align="left">BoQ Preparation Guidelines</td>
+																	<span id="If_0_47">
+																		<td><a id="DirectLink_12" title="View" href="/eprocure/app?component=%24DirectLink&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=SY%2BJhzrioc4HHIJd9yE%2FeeHTM13ZD0zFoVFjmKS6lXSkuc9PsAiFYqNnpygNStf53">ItemRate_BOQ_Updated_v906.pdf</a>
+																		<span id="If_43">
+																		<a id="DirectLink_0_11" onClick="return openPopUp(this, 'location=no, scrollbars=yes, toolbar=no, width=400, height=250, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes')" class="blue_link" href="/eprocure/app?component=%24DirectLink_0&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=ZH4sIAAAAAAAAAFVSTWgTQRSe3TTYNCptWvEHKkFFUHBbEETxYpOgpE3Tn7SKXuJ0d5pOOzsznZlNNx6kPWiFHvSg4EGwB4%2B9efGmeBKpx579wZvoVdCLM5tdm%2Bxh2Dff9973vfdm5ydISwEuNFjTodh1Gog7PpQKCQdRhVXLmYyiElujhEFPVrBUt6yPs193XxIbDFZArwsVajDRUiBXWYZNOEIgbYzUlMC0cbUCMq5AmuEVNKG%2Fg1BhEZyN4ZI%2B%2FhMChcmIudGEAx5za%2Fge6i5fYsECMXBWwz720VyLo1VwH1ja0SImqAr9JB5M4jHqzQtyE5IggWzsmT9bJ2E55irc1DqDHToFxgiCVAsNJYQSlpzAVmeZo1gWl5C7UmBhjE5xhRk1cLoCclhe1xamoVqqIYJc3W6M9HKBmdBjjl2kZJV1GyhTPV0ktIFDEjeonmkRCVVObKf1jkhiIxNwrz3qGM3GF2aU5iqlFQJBInrIFRgoYM9DIj8JaQBJfgIr%2FRYOG3HHiDvRjra%2BP9l9fPqzDaxxkG6arkMB%2BvdJ1cBfQOLhzrPh7NMvWzYAIQftz9bVchFRrhJnTm9JKujzs8f2Pli1t0hXLIM0hZTJMJE1m3eM3aXlDWvitjqeMvXWegGwJovnR7fDUxd378ou%2FfZTWH%2F9fvzcyt8eXbSU2DR99l3b9GZ%2BPDj5RoEU9xYVGC4r5M9qhXphaqY%2B3x5QvXll9JKjcZOSk%2BbMxE2c0WoD%2B2rxg%2FiUF%2Bt7L%2F780nJ3Ejlu8ShzCJjzSFeVTHeVeKu5b9uvfm9sXm5PosO0zujryO%2BZrypwosBm8tMCcSigeVz5GwH2EMEUyS4pO4oORjNzs%2F2PnofZBf8d%2FwfqdHGF6gMAAA%3D%3D"><img src="images/certificate.png" border="0" alt="Digital Signature"/></a>
+																		</span>
+																		</td>
+																	</span>
+																	
+																	<td>28-Apr-2018</td>
+																	<td align="right">748.54</td>
+																
+	</tr>
+
+	<tr class="odd" id="informal_12">
+		
+	     															<td align="left"></td>
+																	<td align="left"></td>
+																	<span id="If_0_49">
+																		<td><a id="DirectLink_13" title="View" href="/eprocure/app?component=%24DirectLink&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=Sl0xuR56PPce%2F0dxegYoJCWrSJa6AlmBKy9XNuMoGlTM%3D">ItemWise_BOQ_New_v906.pdf</a>
+																		<span id="If_45">
+																		<a id="DirectLink_0_12" onClick="return openPopUp(this, 'location=no, scrollbars=yes, toolbar=no, width=400, height=250, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes')" class="blue_link" href="/eprocure/app?component=%24DirectLink_0&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=ZH4sIAAAAAAAAAFVSMW8TMRT2XRpoCKA0LYIOSBUIBEhcOlVCLDSJkNKmKZCWCoQUuXdu4tZnu7YvuTCgsLB0aAfYQPADuiAmJlAnhMpYMQISI7CxwIJ9uaPJDU%2F3%2FH1%2B3%2Ffe8%2B5PkJYCXG2ytkOx6zQRd3woFRIOogqrrrMQZWXWoYRBT1axVCvWxzvf9l8SG4xXwagLFWoy0VUgX12HbVggkDYLdSUwbV6vgowrkGZ4RU3IDRCqLIKzMVzW4T8hUJgUzIkmHPWYW8cP0XD5MgtWiYGzGvaxj5a6HG2CR8DSjtYwQTXoJ%2Fl4ks9Sb1mQu5AECWRjz%2FzZ%2BhKWs67Cba0zPqBTZIwgSLXQREIoY8kJ7A6WOY1lqYXcjSILY3SRK8yogdNVkMfyprZwC6pWHRHk6nZjZJQLzIQec%2BwiJWts2ECF6ukioQ2ckLhJ9UxLSKhKYjutd0QSG5mAe%2F1Rx2g2PjCjNEcprRAIEtFDrsBYEXseElMLkAaQTM1jpd%2FCSSPuGHEn2tHW95397fNfbGDNgXTbdB0KkDsk1QJ%2FFYknu8%2FOZp9%2B3bIBCDnof7aulo%2BIcpM4S3pLUkGfXzxz8MGqv0O6YgWkKaRMhoms2bxj7LbWH1vz99RkytTrjAJgLZSuTL8Kz31%2B3ZJD%2Bv2n0HuzN3d54%2B%2BILlpObJo%2Bj93o%2Fbj0e2%2F7gQIp7q0pMFlRyF%2FBEjWKi7cbNdRptK9NzzgaM%2FS8NDETN3BBK40dKsWP4dOU6B08%2F%2FNLS91PpLjFo5sTwMRTQ1UyfCAdWa7xIdSOsuNRi242N7MTHnnx9j3%2FByPs1oSZAwAA"><img src="images/certificate.png" border="0" alt="Digital Signature"/></a>
+																		</span>
+																		</td>
+																	</span>
+																	
+																	<td>28-Apr-2018</td>
+																	<td align="right">541.52</td>
+																
+	</tr>
+
+	<tr class="even" id="informal_13">
+		
+	     															<td align="left"></td>
+																	<td align="left"></td>
+																	<span id="If_0_51">
+																		<td><a id="DirectLink_14" title="View" href="/eprocure/app?component=%24DirectLink&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=Sdwv0QsCLlYxPt8XXgZNUYwUgE58T5YwaZQ%2BS%2B7iqBZNOBs2ZFyRol7ffLNaV6a1p">Percentage_BOQ_Updated_v906.pdf</a>
+																		<span id="If_47">
+																		<a id="DirectLink_0_13" onClick="return openPopUp(this, 'location=no, scrollbars=yes, toolbar=no, width=400, height=250, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes')" class="blue_link" href="/eprocure/app?component=%24DirectLink_0&amp;page=BiddersManualKit&amp;service=direct&amp;session=T&amp;sp=ZH4sIAAAAAAAAAFVSv08UQRid3eMi5%2FkDDoyaaCQhIdHEhcrEaAHHRQMcB3qg0YYMu8MyMDczzMweeyQaaGwotNDORHuJjY2diZUxWBk6EyWx1T9AG7%2FZ25W7LSb7zXvzvff92PuF8lqhq6Foepz6Xkik18DaEOURbqhpebNJVBGbnAkc6CrV5r7z%2Be7h%2FivmooEq6vWxIaFQLYNK1TXcxKMM83C0bhTl4Y0qKviKACMoA6Gvg1AVCVxM4Qoc%2FwmRoWzU3gDhWCD8Ot0i3ekrIlpmFi4C3KANstCSZAM9Rg44WqGM1HAjiweyeIIHi4rdwyzKIJcG9s%2BFR1RP%2BIY2QWegQ6csBCOYg9BgRqhQLRludaY5S%2FXkKvHXyyJO0TlpqOAWzldRiepbYGEem9U6YcSHclOkVyoqFLQ5dZHTNdFtYIpDd4kCAyc1DTn0dJIoM5XZzsOMWGajEMmg3eoULaYXtpX2KgcKkWIJPZYG9ZdpEBA1NIt5hNnQDDWwC6esuGfFvWRGuz%2Bf7T8d%2Fu4iZxrlm7bqWKG%2BI1ItaiwT9WTvxcXi8x%2B7LkKxRO3PhWylhKg3mLcAU9IGN%2BTIuYNPTv0DgYxTKM8xFzrOZO3kPWt3dW3HmXlgzudsvs1ehJzZyStjr%2BPhRzfndZd%2BexW2332cvrz%2BtweSVjKbts7j4ztfb78d3Do0KCeDFYMuzRPlw27jkCyV5%2B4sLbZbtNS8PnbNA4Z9VNL2LKRljIBe%2F5FeuhJfhtT2wcs%2Fv0HwYSYoHZm8HET2PNOVpSA7wp7FmuxC3SQ6kRTqF09%2Fex9feLM1Lv8B8SUGCZ8DAAA%3D"><img src="images/certificate.png" border="0" alt="Digital Signature"/></a>
+																		</span>
+																		</td>
+																	</span>
+																	
+																	<td>28-Apr-2018</td>
+																	<td align="right">570.41</td>
+																
+	</tr>
+
+
+
+																<tr>
+																	<td colspan="4" class="list_footer">&nbsp;</td>
+																</tr>
+															
+</table>
+
+
+														</td>
+													</tr>
+												</span>
+												
+												
+												<tr>
+													<td class="td_space">&nbsp;</td>
+												</tr>
+										  </table>
+										  <!-- END: interface_elements -->
+										</td>
+									</tr>
+								</table>
+							</td>
+						</tr>								
+					</table>
+					<!-- End : Content Area -->
+				</td>
+			</tr>
+		</table>
+	</form>
+
+							<!-- Page content ends here -->	
+							</td>				
+						</tr>
+					</table>
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" height="40">
+					<table width="100%" cellspacing="0" cellpadding="0">
+	 <tr style="background-color:#E8E8E8;"> 
+	 <td height="25" class="text2" align="center"><b>Visitor No:32744775</b></td>
+		
+	  </tr>
+	 <tr style="background-color:#E8E8E8;"> 
+	
+		<td height="25" class="text2" align="center">Contents owned and maintained by concerned Departments in coordination with Finance Department and Information Technology Department, Government of India		  
+		 </td>
+	  </tr>
+	  <tr valign="top" class="secondaryBg"> 
+		<td>
+			<table width="100%" height="22" border="0" cellpadding="1" cellspacing="1">
+
+				
+				<tr class="footer">
+					<td width="40%" valign="top" align="left">Designed, Developed and Hosted by<br/>  <a href="http://www.nic.in" target="_blank" rel="noopener noreferrer" class="footerlink">National Informatics Centre</a></td>
+					<td width="40%" align="left">
+						 Version : 1.09.23 16-Oct-2025<br />
+						(c) 2017 Tenders NIC, All rights reserved.<br/>Site best viewed with a screen resolution 1920 x 1080.</td>					
+					<td width="20%" valign="top" align="right"><a id="PageLink_14" class="footerlink" href="/eprocure/app?page=Disclaimer&amp;service=page">Portal policies</a></td>
+				</tr>
+			</table>
+		</td>
+	  </tr>
+</table>
+				</td>
+			</tr>
+			<tr>
+			    <td>
+			        <form method="post" action="/eprocure/app" id="WebBorder_0">
+<div style="display:none;" id="WebBorder_0hidden"><input type="hidden" name="formids" value="domainUrl" />
+<input type="hidden" name="seedids" value="ZH4sIAAAAAAAAAF1QQU7DMBBsD/zERx/iNgm5EkFRRYpQQeJYucmGWji7ke0SlTdxRPyKP7BpGqi42DOa3dnZ/fieXLxPJtOv6af04N5MCSKSrX7pv5KalhAwHDEGbRAcYw/eG8Ietfw8wzYnV7Gk5BLZJYgsko87sJbVKzyIVOZUHYbSJ2pzjYORNfiqWF3WIs7kgpyYR0w2kUhm8sZ6EPPkZLlRYhaNeMY9O2qg4H62eeC4Pdyk5+RymHdPYVjqV8gGoYA6rAD3zG6B85jyn51QybnCqWK5BuRFj9somZuKiV9p3Gt7Z/ozVdShJV0FvbXAJSP3hfFhTR2XmACOkRcqlQZrco22QsWyc7ptoerhtXFQhjHDH+MIrHL2BVHoL/gD5VYE/L8BAAA=" />
+<input type="hidden" name="component" value="$WebBorder.WebBorder" />
+<input type="hidden" name="page" value="BiddersManualKit" />
+<input type="hidden" name="service" value="direct" />
+<input type="hidden" name="session" value="T" />
+<input type="hidden" name="submitmode" value="" />
+<input type="hidden" name="submitname" value="" />
+<input type="hidden" name="domainUrl" id="domainUrl" value="Shttps://eprocure.gov.in/eprocure/app" />
+</div>
+				       
+				   </form>
+			    </td>
+			</tr>
+		</table>
+	</div>
+<script type="text/javascript"><!--
+tapestry.addOnLoad(function(e) {
+dojo.require("tapestry.form");tapestry.form.registerForm("BiddersManualKit");
+
+tapestry.form.registerForm("WebBorder_0");});
+// --></script></body>
+</html>
